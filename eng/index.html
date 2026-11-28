@@ -20,72 +20,10 @@
     <link href="../css/bootstrap.min.css" rel="stylesheet" />
     <!-- https://getbootstrap.com -->
     <link href="../css/templatemo-new-vision.css" rel="stylesheet" />
-  </head>
+    <script src="../js/lang.js"></script>
+</head>
 
   <body>
-    <script>
-      // 🌍 AUTO WYKRYWANIE JĘZYKA (tylko przy pierwszym wejściu)
-      (function () {
-        const savedLang = localStorage.getItem("site-lang");
-        if (savedLang) return;
-
-        const lang = navigator.language;
-
-        const path = window.location.pathname;
-
-        // tylko jeśli jesteśmy na głównej stronie PL
-        if (path === "/" || path.includes("index.html")) {
-          if (lang.startsWith("en")) {
-            window.location.href = "/eng/index.html";
-          } else if (lang.startsWith("ru")) {
-            window.location.href = "/rus/index.html";
-          }
-        }
-      })();
-
-      // 🌐 ZMIANA JĘZYKA (INTELIGENTNA – zachowuje podstronę)
-      function setLanguage(lang) {
-        localStorage.setItem("site-lang", lang);
-
-        const path = window.location.pathname;
-
-        // 🧠 mapowanie stron
-        const routes = {
-          "index.html": {
-            pl: "/index.html",
-            en: "/eng/index.html",
-            ru: "/rus/index.html",
-          },
-          "wspolpraca.html": {
-            pl: "/wspolpraca.html",
-            en: "/eng/cooperation.html",
-            ru: "/rus/wspolpraca.html",
-          },
-          "debugowaniecienia.html": {
-            pl: "/debugowaniecienia.html",
-            en: "/eng/shadowdebugging.html",
-            ru: "/rus/debugowaniecienia.html",
-          },
-          "contact.html": {
-            pl: "/contact.html",
-            en: "/eng/contact.html",
-            ru: "/rus/kontakt.html",
-          },
-        };
-
-        // znajdź aktualną stronę
-        let currentPage = "index.html";
-
-        for (let key in routes) {
-          if (path.includes(key)) {
-            currentPage = key;
-          }
-        }
-
-        // przekierowanie
-        window.location.href = routes[currentPage][lang];
-      }
-    </script>
     <!-- Page Header -->
     <div class="container-fluid">
       <div class="tm-site-header">
@@ -149,19 +87,6 @@
             </div>
           </div>
         </div>
-      </div>
-      <div
-        style="
-          display: flex;
-          gap: 10px;
-          align-items: center;
-          margin-left: 20px;
-          font-size: 20px;
-        "
-      >
-        <span onclick="setLanguage('pl')" style="cursor: pointer">🇵🇱</span>
-        <span onclick="setLanguage('en')" style="cursor: pointer">🇬🇧</span>
-        <!-- <span onclick="setLanguage('ru')" style="cursor:pointer;">🇷🇺</span> -->
       </div>
       <div class="row">
         <div class="col-12">

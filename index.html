@@ -5,8 +5,8 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <meta http-equiv="X-UA-Compatible" content="ie=edge" />
 
-    <title>Szaman z IT – O mnie i NazdrowiePL</title>
-    <meta name="description" content="Patryk Teledziński – Szaman z IT. Poznaj moją drogę od IT do pracy z emocjami oraz kanał zdrowotny NazdrowiePL, który prowadzę z Janem Szczepańskim i Bożeną Ryczkowską." />
+    <title>Szaman z IT – O mnie i kanał NaZdrowiePL</title>
+    <meta name="description" content="Patryk Teledziński – Szaman z IT. Poznaj moją drogę od IT do pracy z emocjami oraz kanał YouTube NaZdrowiePL o roślinach, jedzeniu i zdrowiu, który prowadzę z Janem Szczepańskim i Bożeną Ryczkowską." />
 
     <link
       href="https://fonts.googleapis.com/css?family=Open+Sans:400,800"
@@ -21,90 +21,11 @@
     <link href="css/bootstrap.min.css" rel="stylesheet" />
     <!-- https://getbootstrap.com -->
     <link href="css/templatemo-new-vision.css" rel="stylesheet" />
-    <style>
-      .nazdrowie-feature {
-        margin-top: 60px;
-        padding: 28px;
-        background: #edf5f1;
-        border-bottom: 4px solid #34644c;
-      }
-      .nazdrowie-feature-inner { max-width: 1120px; margin: 0 auto; }
-      .nazdrowie-feature h3 { margin: 8px 0 16px; color: #244b38; font-weight: 800; font-size: clamp(1.6rem, 4vw, 2.5rem); }
-      .nazdrowie-feature p { color: #334b40; max-width: 850px; margin-bottom: 18px; }
-      .nazdrowie-label { color: #34644c; font-weight: 800; letter-spacing: .08em; text-transform: uppercase; font-size: .8rem; }
-      .nazdrowie-banner { display: block; margin: 24px 0 0; }
-      .nazdrowie-banner img { display: block; width: 100%; height: auto; border-radius: 8px; }
-      .nazdrowie-button { display: inline-block; padding: 12px 20px; border-radius: 4px; background: #315f48; color: #fff; font-weight: 800; }
-      .nazdrowie-button:hover, .nazdrowie-button:focus { background: #244b38; color: #fff; }
-      .nazdrowie-feature a:focus-visible { outline: 3px solid #1f468f; outline-offset: 5px; }
-      @media (max-width: 576px) { .nazdrowie-feature { padding: 24px 15px; } }
-    </style>
-  </head>
+    <link href="css/nazdrowie.css" rel="stylesheet" />
+    <script src="js/lang.js"></script>
+</head>
 
   <body>
-    <script>
-      // 🌍 AUTO WYKRYWANIE JĘZYKA (tylko przy pierwszym wejściu)
-      (function () {
-        const savedLang = localStorage.getItem("site-lang");
-        if (savedLang) return;
-
-        const lang = navigator.language;
-
-        const path = window.location.pathname;
-
-        // tylko jeśli jesteśmy na głównej stronie PL
-        if (path === "/" || path.includes("index.html")) {
-          if (lang.startsWith("en")) {
-            window.location.href = "/eng/index.html";
-          } else if (lang.startsWith("ru")) {
-            window.location.href = "/rus/index.html";
-          }
-        }
-      })();
-
-      // 🌐 ZMIANA JĘZYKA (INTELIGENTNA – zachowuje podstronę)
-      function setLanguage(lang) {
-        localStorage.setItem("site-lang", lang);
-
-        const path = window.location.pathname;
-
-        // 🧠 mapowanie stron
-        const routes = {
-          "index.html": {
-            pl: "/index.html",
-            en: "/eng/index.html",
-            ru: "/rus/index.html",
-          },
-          "wspolpraca.html": {
-            pl: "/wspolpraca.html",
-            en: "/eng/cooperation.html",
-            ru: "/rus/wspolpraca.html",
-          },
-          "debugowaniecienia.html": {
-            pl: "/debugowaniecienia.html",
-            en: "/eng/shadowdebugging.html",
-            ru: "/rus/debugowaniecienia.html",
-          },
-          "contact.html": {
-            pl: "/contact.html",
-            en: "/eng/contact.html",
-            ru: "/rus/kontakt.html",
-          },
-        };
-
-        // znajdź aktualną stronę
-        let currentPage = "index.html";
-
-        for (let key in routes) {
-          if (path.includes(key)) {
-            currentPage = key;
-          }
-        }
-
-        // przekierowanie
-        window.location.href = routes[currentPage][lang];
-      }
-    </script>
     <!-- Page Header -->
     <div class="container-fluid">
       <div class="tm-site-header">
@@ -146,6 +67,9 @@
                       >
                     </li>
                     <li class="nav-item">
+                      <a class="nav-link tm-nav-link" href="nazdrowiepl.html">NaZdrowiePL</a>
+                    </li>
+                    <li class="nav-item">
                       <a class="nav-link tm-nav-link" href="wspolpraca.html"
                         >Współpraca</a
                       >
@@ -170,19 +94,6 @@
           </div>
         </div>
       </div>
-      <div
-        style="
-          display: flex;
-          gap: 10px;
-          align-items: center;
-          margin-left: 20px;
-          font-size: 20px;
-        "
-      >
-        <span onclick="setLanguage('pl')" style="cursor: pointer">🇵🇱</span>
-        <span onclick="setLanguage('en')" style="cursor: pointer">🇬🇧</span>
-        <!-- <span onclick="setLanguage('ru')" style="cursor:pointer;">🇷🇺</span> -->
-      </div>
       <div class="row">
         <div class="col-12">
           <div class="tm-main-bg"></div>
@@ -201,19 +112,26 @@
           </div>
           <section class="nazdrowie-feature" aria-labelledby="nazdrowie-title">
             <div class="nazdrowie-feature-inner">
-              <span class="nazdrowie-label">Mój najnowszy projekt · YouTube</span>
-              <h3 id="nazdrowie-title">NazdrowiePL — rozmowy o zdrowiu</h3>
+              <span class="nazdrowie-label">Mój najnowszy projekt · Kanał YouTube</span>
+              <h3 id="nazdrowie-title">NaZdrowiePL — rośliny, jedzenie i zdrowie</h3>
               <p>
                 Wspólnie z <strong>Janem Szczepańskim</strong> i <strong>Bożeną Ryczkowską</strong>
-                prowadzę kanał YouTube <strong>NazdrowiePL</strong> o tematyce zdrowotnej.
-                Bożena jest moją mentorką w dziedzinie medycyny i pomysłodawczynią kanału.
-                Ten projekt to kolejny etap mojego zainteresowania człowiekiem, jego
-                zdrowiem i jakością życia. Zapraszam Cię do oglądania naszych materiałów.
+                prowadzę kanał YouTube <strong>NaZdrowiePL</strong>. Pokazujemy zioła i rośliny,
+                zaglądamy do dawnych receptur, gotujemy i sprawdzamy, co z wiedzy naszych
+                przodków może przydać się dzisiaj. Bożena jest moją mentorką w dziedzinie
+                medycyny i pomysłodawczynią kanału.
               </p>
-              <a class="nazdrowie-button" href="https://www.youtube.com/@NazdrowiePL">Oglądaj NazdrowiePL na YouTube</a>
-              <a class="nazdrowie-banner" href="https://www.youtube.com/@NazdrowiePL" aria-label="Przejdź do kanału NazdrowiePL na YouTube">
-                <img src="https://yt3.googleusercontent.com/Ti0d7qBr-HOumP3D7SUWGVWrzq_aM-kwksRyCKGE6qwi9zsmHZ4Z8MHv0M8F8TT4e0iQ-9pPiw=w1707-fcrop64=1,00005a57ffffa5a8-k-c0xffffffff-no-nd-rj" alt="Grafika kanału Na zdrowie — NazdrowiePL" fetchpriority="high" />
-              </a>
+              <div class="nz-video" style="margin: 8px 0 22px;">
+                <iframe
+                  src="https://www.youtube-nocookie.com/embed/videoseries?list=UU_JnYb_ph4xOU39twzTz4Qw"
+                  title="NaZdrowiePL – najnowszy odcinek" loading="lazy"
+                  allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                  referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+              </div>
+              <div class="nz-actions">
+                <a class="nz-btn nz-btn-yt" href="https://www.youtube.com/@NazdrowiePL?sub_confirmation=1" target="_blank" rel="noopener"><i class="fab fa-youtube" aria-hidden="true"></i> Subskrybuj kanał</a>
+                <a class="nazdrowie-button" href="nazdrowiepl.html">Wszystkie odcinki i o kanale</a>
+              </div>
             </div>
           </section>
 
@@ -247,7 +165,7 @@
                     Tak powstał <strong>Szaman z IT</strong> — nazwa, która łączy
                     moje doświadczenie analityczne z intuicją, wyobraźnią
                     i zainteresowaniem ludzką świadomością. Dziś tę drogę rozwijam
-                    także poprzez współtworzenie kanału NazdrowiePL.
+                    także poprzez współtworzenie kanału <a href="nazdrowiepl.html">NaZdrowiePL</a>.
                   </p>
                 </div>
               </div>
@@ -601,6 +519,7 @@
                   >O mnie</a
                 >
               </li>
+              <li><a href="nazdrowiepl.html" class="footer-link" style="color:#222; text-decoration:none; font-weight:600;">NaZdrowiePL</a></li>
               <li>
                 <a
                   href="wspolpraca.html"

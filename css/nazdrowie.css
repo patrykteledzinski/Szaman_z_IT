@@ -1,0 +1,109 @@
+/* Style kanału NaZdrowiePL — używane na stronie głównej i na nazdrowiepl.html */
+
+:root {
+  --nz-green: #315f48;
+  --nz-green-dark: #244b38;
+  --nz-green-soft: #edf5f1;
+  --nz-text: #334b40;
+  --nz-yt: #c4302b;
+}
+
+/* ---------- Sekcja na stronie głównej ---------- */
+.nazdrowie-feature {
+  margin-top: 60px;
+  padding: 28px;
+  background: var(--nz-green-soft);
+  border-bottom: 4px solid #34644c;
+}
+.nazdrowie-feature-inner { max-width: 1120px; margin: 0 auto; }
+.nazdrowie-feature h3 { margin: 8px 0 16px; color: var(--nz-green-dark); font-weight: 800; font-size: clamp(1.6rem, 4vw, 2.5rem); }
+.nazdrowie-feature p { color: var(--nz-text); max-width: 850px; margin-bottom: 18px; }
+.nazdrowie-label { color: #34644c; font-weight: 800; letter-spacing: .08em; text-transform: uppercase; font-size: .8rem; }
+.nazdrowie-banner { display: block; margin: 24px 0 0; }
+.nazdrowie-banner img { display: block; width: 100%; height: auto; border-radius: 8px; }
+.nazdrowie-feature a:focus-visible,
+.nz-page a:focus-visible { outline: 3px solid #1f468f; outline-offset: 5px; }
+
+/* ---------- Przyciski ---------- */
+.nazdrowie-button,
+.nz-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 12px 20px;
+  border-radius: 4px;
+  background: var(--nz-green);
+  color: #fff;
+  font-weight: 800;
+  text-decoration: none;
+}
+.nazdrowie-button:hover, .nazdrowie-button:focus,
+.nz-btn:hover, .nz-btn:focus { background: var(--nz-green-dark); color: #fff; text-decoration: none; }
+.nz-btn-yt { background: var(--nz-yt); }
+.nz-btn-yt:hover, .nz-btn-yt:focus { background: #9e2622; }
+.nz-btn-ghost { background: transparent; color: var(--nz-green-dark); border: 2px solid var(--nz-green); }
+.nz-btn-ghost:hover, .nz-btn-ghost:focus { background: var(--nz-green); color: #fff; }
+.nz-actions { display: flex; flex-wrap: wrap; gap: 12px; margin: 8px 0 0; }
+
+/* ---------- Osadzony film ---------- */
+.nz-video {
+  position: relative;
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  border-radius: 8px;
+  overflow: hidden;
+  background: #000;
+  box-shadow: 0 8px 25px rgba(0, 0, 0, .15);
+}
+.nz-video iframe { position: absolute; inset: 0; width: 100%; height: 100%; border: 0; }
+
+/* ---------- Podstrona nazdrowiepl.html ---------- */
+.nz-hero-bg {
+  background-image: url(../img/nazdrowie.webp);
+  background-size: cover;
+  background-position: center 30%;
+  aspect-ratio: 16 / 7;
+  max-height: 70vh;
+  width: 100%;
+}
+@media (max-width: 768px) {
+  .nz-hero-bg { background-image: url(../img/nazdrowie-800.webp); aspect-ratio: 3 / 2; }
+}
+
+.nz-page { color: var(--nz-text); }
+.nz-section { max-width: 1120px; margin: 0 auto; padding: 48px 15px; }
+.nz-section h2 { color: var(--nz-green-dark); font-weight: 800; font-size: clamp(1.5rem, 3.5vw, 2.2rem); margin-bottom: 16px; }
+.nz-section h3 { color: var(--nz-green-dark); font-weight: 800; font-size: 1.15rem; margin-bottom: 8px; }
+.nz-section p { max-width: 850px; }
+.nz-alt { background: var(--nz-green-soft); }
+.nz-lead { font-size: 1.15rem; }
+.nz-pillars { display: flex; flex-wrap: wrap; gap: 8px 18px; padding: 0; margin: 20px 0; list-style: none; font-weight: 800; color: var(--nz-green); letter-spacing: .06em; text-transform: uppercase; font-size: .85rem; }
+
+.nz-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(240px, 1fr)); gap: 24px; margin-top: 24px; }
+
+.nz-episode { display: block; color: inherit; text-decoration: none; border-radius: 8px; overflow: hidden; background: #fff; box-shadow: 0 4px 14px rgba(0, 0, 0, .08); transition: transform .2s, box-shadow .2s; }
+.nz-episode:hover, .nz-episode:focus { transform: translateY(-3px); box-shadow: 0 10px 24px rgba(0, 0, 0, .14); color: inherit; text-decoration: none; }
+.nz-episode img { display: block; width: 100%; aspect-ratio: 16 / 9; object-fit: cover; }
+.nz-episode-body { padding: 14px 16px 16px; }
+.nz-episode-no { display: block; font-size: .75rem; font-weight: 800; letter-spacing: .08em; text-transform: uppercase; color: var(--nz-green); margin-bottom: 4px; }
+.nz-episode-title { font-weight: 800; color: var(--nz-green-dark); }
+
+.nz-host { background: #fff; border-radius: 8px; padding: 22px; box-shadow: 0 4px 14px rgba(0, 0, 0, .06); }
+.nz-host i { color: var(--nz-green); margin-bottom: 12px; }
+.nz-host-role { font-size: .85rem; font-weight: 800; color: var(--nz-green); margin-bottom: 8px; }
+
+.nz-disclaimer { font-size: .85rem; color: #5b6b63; border-left: 3px solid var(--nz-green); padding-left: 12px; margin-top: 24px; }
+
+/* ---------- Stopka ---------- */
+.nz-footer { background: #fff; padding: 40px 20px; text-align: center; }
+.nz-footer ul { list-style: none; padding: 0; margin: 0 0 20px; display: flex; justify-content: center; gap: 20px; flex-wrap: wrap; }
+.nz-footer a { color: #222; text-decoration: none; font-weight: 600; }
+.nz-footer-icon { display: inline-block; font-size: 50px; margin-bottom: 15px; animation: nz-spin 8s linear infinite; }
+.nz-footer p { color: #555; font-size: 14px; margin: 0; }
+@keyframes nz-spin { to { transform: rotate(360deg); } }
+@media (prefers-reduced-motion: reduce) { .nz-footer-icon { animation: none; } }
+
+@media (max-width: 576px) {
+  .nazdrowie-feature { padding: 24px 15px; }
+  .nz-section { padding: 36px 15px; }
+}
