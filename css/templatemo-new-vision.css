@@ -869,6 +869,9 @@ figure.effect-zoe:hover p.icon-links a:first-child {
 
 /* Menu z 5 pozycjami: bez łamania nazw i z mniejszymi odstępami */
 .tm-nav-link { white-space: nowrap; }
-@media (min-width: 992px) and (max-width: 1399px) {
-    .tm-nav-link { padding: 25px 14px; margin-left: 6px; font-size: 1.1rem; }
+@media (min-width: 992px) {
+    .tm-nav-link { padding: 25px 12px; margin-left: 4px; font-size: 1.05rem; }
+}
+@media (min-width: 992px) and (max-width: 1199px) {
+    .tm-nav-link { padding: 25px 8px; margin-left: 0; font-size: .98rem; }
 }
