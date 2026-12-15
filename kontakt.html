@@ -91,7 +91,7 @@
         <div class="row tm-welcome-row">
           <div class="col-lg-6 mb-5 tm-contact-box">
             <div class="tm-contact-form-wrap">
-              <form id="contact-form" action="https://formsubmit.co/patryk603@gmail.com" method="POST"
+              <form id="contact-form" data-k="moc.liamg@306kyrtap" method="POST"
                 class="tm-contact-form">
 
                 <!-- Wyłącz captcha jeśli chcesz -->
@@ -129,7 +129,7 @@
                   Kontakt ze mną jest możliwy poprzez telefon, email lub formularz kontaktowy po lewej stronie.
                 </p>
                 <p class="mb-1">Tel: <a href="tel:+48664330640" class="tm-link">+48 664330640</a></p>
-                <p>Email: <a href="mailto:patryk603@gmail.com" class="tm-link">patryk603@gmail.com</a></p>
+                <p>Email: <a data-k="moc.liamg@306kyrtap" class="tm-link">…</a></p>
               </div>
             </div>
           </div>
@@ -189,6 +189,7 @@
   <script src="js/jquery-3.4.1.min.js"></script>
   <script src="js/bootstrap.min.js"></script>
   <script src="js/templatemo-script.js"></script>
+<script>document.querySelectorAll("[data-k]").forEach(function(e){var a=e.getAttribute("data-k").split("").reverse().join("");if(e.tagName==="FORM")e.action="https://formsubmit.co/"+a;else{e.href="mailto:"+a;e.textContent=a}})</script>
 </body>
 
 </html>
