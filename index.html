@@ -1,587 +1,399 @@
 <!doctype html>
 <html lang="pl">
-  <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <meta http-equiv="X-UA-Compatible" content="ie=edge" />
-
-    <title>Szaman z IT – O mnie i kanał NaZdrowiePL</title>
-    <meta name="description" content="Patryk Teledziński – Szaman z IT. Poznaj moją drogę od IT do pracy z emocjami oraz kanał YouTube NaZdrowiePL o roślinach, jedzeniu i zdrowiu, który prowadzę z Janem Szczepańskim i Bożeną Ryczkowską." />
-
-    <link
-      href="https://fonts.googleapis.com/css?family=Open+Sans:400,800"
-      rel="stylesheet"
-    />
-    <!-- https://fonts.google.com/specimen/Open+Sans?selection.family=Open+Sans -->
-    <link href="css/all.min.css" rel="stylesheet" />
-    <!-- https://fontawesome.com/ -->
-    <link href="slick/slick.css" rel="stylesheet" />
-    <!-- https://kenwheeler.github.io/slick/ -->
-    <link href="slick/slick-theme.css" rel="stylesheet" />
-    <link href="css/bootstrap.min.css" rel="stylesheet" />
-    <!-- https://getbootstrap.com -->
-    <link href="css/templatemo-new-vision.css" rel="stylesheet" />
-    <link href="css/nazdrowie.css" rel="stylesheet" />
-    <script src="js/lang.js"></script>
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Szaman z IT – Patryk Teledziński: o mnie, kanał NaZdrowiePL i gry</title>
+  <meta name="description" content="Patryk Teledziński – Szaman z IT. Ponad 16 lat w IT, dziś praca z emocjami i wyobraźnią (DebugowanieCienia), kanał YouTube NaZdrowiePL o roślinach, jedzeniu i zdrowiu oraz gry przeglądarkowe w budowie.">
+  <meta property="og:title" content="Szaman z IT – Patryk Teledziński">
+  <meta property="og:description" content="O mnie, kanał YouTube NaZdrowiePL i gry w budowie.">
+  <meta property="og:image" content="https://szamanzit.pl/img/szaman-it-1600.webp">
+  <meta property="og:type" content="website">
+  <meta name="theme-color" content="#16336b">
+  <link rel="alternate" hreflang="pl" href="https://szamanzit.pl/">
+  <link rel="alternate" hreflang="en" href="https://szamanzit.pl/eng/index.html">
+  <link rel="preload" href="fonts/nunito-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="fonts/fonts.css">
+  <link rel="stylesheet" href="css/all.min.css">
+  <link rel="stylesheet" href="css/naglowek.css">
+  <link rel="stylesheet" href="css/strona.css">
+  <script src="js/lang.js"></script>
 </head>
+<body id="top">
+  <a class="skip" href="#tresc">Przejdź do treści</a>
 
-  <body>
-    <!-- Page Header -->
-    <div class="container-fluid">
-      <div class="tm-site-header">
-        <div class="row">
-          <div class="col-12 tm-site-header-col">
-            <div class="tm-site-header-left">
-              <i class="far fa-2x fa-eye tm-site-icon"></i>
-              <h1 class="tm-site-name">O mnie</h1>
-            </div>
+  <!-- Symbol huny: używany w logo i w tle zdjęcia -->
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true">
+    <symbol id="huna" viewBox="-50 -50 100 100">
+      <g fill="none" stroke="currentColor" stroke-width="3.2">
+        <circle r="46"/><circle r="35"/><circle r="24"/><circle r="13"/>
+        <path d="M0-46V-13M0 13V46M-46 0H-13M13 0H46M-32.5-32.5-9.2-9.2M9.2 9.2 32.5 32.5M32.5-32.5 9.2-9.2M-9.2 9.2-32.5 32.5"/>
+        <circle r="3.4"/>
+      </g>
+      <path fill="currentColor" d="M0-10 2.6-4.5 8.7-5 5.2 0 8.7 5 2.6 4.5 0 10-2.6 4.5-8.7 5-5.2 0-8.7-5-2.6-4.5Z" fill-rule="evenodd"/>
+      <circle r="3.4" fill="#fff"/><circle r="1.6" fill="currentColor"/>
+    </symbol>
+  </svg>
 
-            <div class="tm-site-header-right tm-menu-container-outer">
-              <!--Navbar-->
-              <nav class="navbar navbar-expand-lg">
-                <!-- Collapse button -->
-                <button
-                  class="navbar-toggler toggler-example"
-                  type="button"
-                  data-toggle="collapse"
-                  data-target="#navbarSupportedContent1"
-                  aria-controls="navbarSupportedContent1"
-                  aria-expanded="false"
-                  aria-label="Rozwiń lub zwiń menu"
-                >
-                  <span class="dark-blue-text"
-                    ><i class="fas fa-bars fa-1x"></i
-                  ></span>
-                </button>
+  <header class="top">
+    <div class="wrap">
+      <a class="logo" href="#top" aria-label="Szaman z IT – początek strony">
+        <svg aria-hidden="true"><use href="#huna"/></svg><span>Szaman z IT</span>
+      </a>
+      <ul class="menu" id="menu">
+        <li><a href="#o-mnie">O mnie</a></li>
+        <li><a href="#nazdrowie">NaZdrowiePL</a></li>
+        <li><a href="#gry">Gry<span class="badge-mini">NOWE</span></a></li>
+        <li><a href="wspolpraca.html">Współpraca</a></li>
+        <li><a href="debugowaniecienia.html">DebugowanieCienia</a></li>
+        <li><a href="kontakt.html">Kontakt</a></li>
+      </ul>
+      <div class="jezyki" role="group" aria-label="Język strony">
+        <button type="button" data-lang="pl" aria-pressed="true" title="Polski">PL</button>
+        <button type="button" data-lang="en" aria-pressed="false" title="English">EN</button>
+        <button type="button" data-lang="zh" aria-pressed="false" title="中文 – Tai Chi">中文</button>
+      </div>
+      <button class="burger" type="button" aria-controls="menu" aria-expanded="false" aria-label="Menu"><i class="fas fa-bars" aria-hidden="true"></i></button>
+    </div>
+  </header>
 
-                <!-- Collapsible content -->
-                <div
-                  class="collapse navbar-collapse tm-nav"
-                  id="navbarSupportedContent1"
-                >
-                  <!-- Links -->
-                  <ul class="navbar-nav mr-auto">
-                    <li class="nav-item active">
-                      <a class="nav-link tm-nav-link" href="#"
-                        >O mnie<span class="sr-only">(bieżąca strona)</span></a
-                      >
-                    </li>
-                    <li class="nav-item">
-                      <a class="nav-link tm-nav-link" href="nazdrowiepl.html">NaZdrowiePL</a>
-                    </li>
-                    <li class="nav-item">
-                      <a class="nav-link tm-nav-link" href="wspolpraca.html"
-                        >Współpraca</a
-                      >
-                    </li>
-                    <li class="nav-item">
-                      <a class="nav-link tm-nav-link" href="debugowaniecienia.html"
-                        >DebugowanieCienia</a
-                      >
-                    </li>
-                    <li class="nav-item">
-                      <a class="nav-link tm-nav-link" href="kontakt.html"
-                        >Kontakt</a
-                      >
-                    </li>
-                  </ul>
-                  <!-- Links -->
-                </div>
-                <!-- Collapsible content -->
-              </nav>
-              <!--/.Navbar-->
-            </div>
-          </div>
+  <main id="tresc">
+    <!-- ===== Start ===== -->
+    <section class="hero">
+      <div class="wrap">
+        <div>
+          <span class="eyebrow">Patryk Teledziński · Warszawa i Krępa</span>
+          <h1>Szaman z IT</h1>
+          <p class="lead">
+            Przez ponad 16 lat dbałem o jakość oprogramowania. Dziś łączę analityczne
+            myślenie z intuicją: pracuję z emocjami i wyobraźnią, współtworzę kanał
+            YouTube o zdrowiu, a po godzinach robię gry.
+          </p>
+          <nav class="sciezki" aria-label="Sekcje strony">
+            <a class="sciezka s1" href="#o-mnie">
+              <i class="far fa-eye" aria-hidden="true"></i>
+              <b>O mnie</b>
+              <span>Moja droga od IT do pracy z człowiekiem</span>
+            </a>
+            <a class="sciezka s2" href="#nazdrowie">
+              <i class="fab fa-youtube" aria-hidden="true"></i>
+              <b>NaZdrowiePL</b>
+              <span>Kanał o roślinach, jedzeniu i zdrowiu</span>
+            </a>
+            <a class="sciezka s3" href="#gry">
+              <i class="fas fa-gamepad" aria-hidden="true"></i>
+              <b>Gry</b>
+              <span>W budowie: gry przeglądarkowe z przymrużeniem oka</span>
+            </a>
+          </nav>
+        </div>
+        <div class="portret">
+          <svg class="krag" aria-hidden="true"><use href="#huna"/></svg>
+          <img src="img/patryk-640.webp" width="640" height="640" alt="Patryk Teledziński – Szaman z IT">
+          <div class="podpis">Patryk Teledziński<small>QA · huna · NaZdrowiePL</small></div>
         </div>
       </div>
-      <div class="row">
-        <div class="col-12">
-          <div class="tm-main-bg"></div>
+    </section>
+
+    <!-- ===== 01 O mnie ===== -->
+    <section class="sekcja" id="o-mnie" aria-labelledby="o-mnie-tytul">
+      <div class="wrap">
+        <div class="naglowek">
+          <span class="nr">01 · O mnie</span>
+          <h2 id="o-mnie-tytul">Od technologii do pracy z człowiekiem</h2>
+        </div>
+
+        <div class="omnie-wstep">
+          <div class="tekst">
+            <p>
+              Nazywam się <strong>Patryk Teledziński</strong>. Pochodzę z Warszawy i mam ponad
+              16 lat doświadczenia w branży IT. Jako specjalista zapewnienia jakości
+              oprogramowania współpracowałem z wieloma firmami technologicznymi. Więcej o tej
+              części mojej drogi znajdziesz na
+              <a href="https://pl.linkedin.com/in/patryk-teledzinski" target="_blank" rel="noopener noreferrer">moim profilu na LinkedIn</a>.
+            </p>
+            <p>
+              W pracy z technologią zależało mi na tym, by ułatwiać ludziom życie. Testowanie
+              nauczyło mnie uważności, zadawania pytań i szukania przyczyn problemów. Z czasem
+              coraz bardziej interesowało mnie również to, jak myślimy, przeżywamy emocje
+              i podejmujemy decyzje.
+            </p>
+          </div>
+          <ul class="fakty">
+            <li><i class="fas fa-laptop-code" aria-hidden="true"></i><span><b>16+ lat w IT</b>Zapewnienie jakości oprogramowania (QA)</span></li>
+            <li><i class="fas fa-tree" aria-hidden="true"></i><span><b>Krępa pod Piasecznem</b>Las, rąbanie drewna i bieganie boso przez cały rok</span></li>
+            <li><i class="fas fa-wind" aria-hidden="true"></i><span><b>Huna</b>Uczę się u Serge’a Kahili Kinga</span></li>
+            <li><i class="fas fa-fire-alt" aria-hidden="true"></i><span><b>Ceremonie bani</b>U boku parmistrza Andreia Lvouskiego</span></li>
+            <li><i class="fab fa-youtube" aria-hidden="true"></i><span><b>NaZdrowiePL</b>Współprowadzę kanał o zdrowiu</span></li>
+          </ul>
+        </div>
+
+        <div class="droga">
+          <article class="etap">
+            <span class="krok" aria-hidden="true">1</span>
+            <div class="ikona"><i class="fas fa-tree" aria-hidden="true"></i></div>
+            <h3>Natura i nowy rytm</h3>
+            <p>
+              Po pandemii i przejściu na pracę zdalną postanowiłem zmienić rytm codzienności.
+              Przeprowadziłem się do Krępy pod Piasecznem. Bliskość lasu, rąbanie drewna
+              i bieganie boso przez cały rok pomogły mi na nowo docenić prostotę i kontakt z naturą.
+            </p>
+            <p>
+              W tym czasie zacząłem zgłębiać hunę i praktyki szamańskie. Tak powstał
+              <strong>Szaman z IT</strong> — nazwa, która łączy moje doświadczenie analityczne
+              z intuicją, wyobraźnią i zainteresowaniem ludzką świadomością.
+            </p>
+          </article>
+          <article class="etap">
+            <span class="krok" aria-hidden="true">2</span>
+            <div class="ikona"><i class="fas fa-wind" aria-hidden="true"></i></div>
+            <h3>Huna i moi nauczyciele</h3>
+            <p>
+              Ważnym początkiem była dla mnie książka <strong>„Szaman miejski”</strong>
+              Serge’a Kahili Kinga. Później sięgnąłem po <strong>„Natychmiastowe uzdrawianie”</strong>
+              i <strong>„Bądź mistrzem ukrytego ja”</strong>. Opisane w nich ćwiczenia stały się
+              punktem wyjścia do pracy z uwagą, wyobraźnią i własnymi reakcjami.
+            </p>
+            <p>
+              Poszukiwania zaprowadziły mnie na cotygodniowe środowe spotkania online
+              z Serge’em Kahili Kingiem. Uczestniczę w nich, zadaję pytania i uczę się
+              bezpośrednio od autora książek, które mnie zainspirowały.
+            </p>
+          </article>
+          <article class="etap">
+            <span class="krok" aria-hidden="true">3</span>
+            <div class="ikona"><i class="fas fa-hot-tub" aria-hidden="true"></i></div>
+            <h3>Natura, spotkania i ceremonia bani</h3>
+            <p>
+              Las stał się dla mnie także miejscem ważnych spotkań. To tam poznałem
+              <strong>Andreia Lvouskiego</strong>, szamana z Białorusi prowadzącego ceremonie bani.
+            </p>
+            <p>
+              Nasze rozmowy przerodziły się we współpracę przy weekendowych ceremoniach.
+              Andrei jest moim nauczycielem — parmistrzem — od którego uczę się prowadzenia
+              ceremonii i towarzyszenia ich uczestnikom.
+            </p>
+          </article>
+          <article class="etap">
+            <span class="krok" aria-hidden="true">4</span>
+            <div class="ikona"><i class="fas fa-yin-yang" aria-hidden="true"></i></div>
+            <h3>DebugowanieCienia</h3>
+            <p>
+              Kolejnym etapem mojej drogi stało się <strong>DebugowanieCienia</strong> —
+              indywidualna praca z emocjami, wyobraźnią i tymi aspektami siebie, które trudno
+              nam zauważyć lub zaakceptować.
+            </p>
+            <p>
+              Korzystam z rozmowy, wizualizacji i intuicji. Analityczna uważność wyniesiona
+              z IT pomaga mi zadawać pytania i porządkować to, co pojawia się w rozmowie.
+            </p>
+          </article>
+        </div>
+
+        <div class="praca">
+          <div>
+            <span class="tag">Praca ze mną</span>
+            <h3>Z czym możesz do mnie przyjść</h3>
+            <p>
+              Spotykam osoby pracujące w firmach, przedsiębiorców i ludzi poszukujących własnej
+              drogi rozwoju. Często łączy ich potrzeba zatrzymania się i lepszego zrozumienia siebie.
+            </p>
+            <p>
+              Możesz chcieć przyjrzeć się powtarzającym się schematom w relacjach, poczuciu
+              utknięcia w pracy lub życiu, trudnym emocjom albo oczekiwaniom, które oddalają Cię
+              od własnych potrzeb. Punktem wyjścia może być też zwykła ciekawość siebie.
+            </p>
+            <p>
+              Ważne są dla mnie uważna rozmowa, szacunek dla Twojego doświadczenia i przestrzeń
+              na własne odpowiedzi.
+            </p>
+            <div class="akcje">
+              <a class="btn btn-brand" href="kontakt.html"><i class="fas fa-envelope" aria-hidden="true"></i> Napisz do mnie</a>
+              <a class="btn btn-ghost" href="debugowaniecienia.html">Więcej o DebugowanieCienia</a>
+            </div>
+          </div>
+          <div>
+            <span class="tag">Pierwsze spotkanie</span>
+            <h3>Jak to wygląda</h3>
+            <ol class="kroki">
+              <li><b>Rozmowa i określenie intencji</b>Opowiadasz o swojej sytuacji i potrzebach. Wspólnie ustalamy kierunek spotkania.</li>
+              <li><b>Wyciszenie i skupienie uwagi</b>Chwila na uspokojenie i zauważenie tego, co czujesz.</li>
+              <li><b>Praca z wyobraźnią i emocjami</b>Przyglądamy się obrazom, skojarzeniom i emocjom. Szukamy znaczeń ważnych dla Ciebie.</li>
+              <li><b>Podsumowanie i dalsze kroki</b>Wracamy do najważniejszych spostrzeżeń. Jeśli to pomocne, proponuję ćwiczenie do samodzielnej refleksji.</li>
+            </ol>
+          </div>
+        </div>
+
+        <h3 class="ksiazki-tytul">Książki, które towarzyszą mojej drodze</h3>
+        <div class="ksiazki">
+          <article class="ksiazka">
+            <img src="https://bigimg.taniaksiazka.pl/images/popups/8D2/50941802311KS.jpg" alt="Okładka: Szaman miejski" loading="lazy" width="300" height="450">
+            <b>Szaman miejski</b><small>Serge Kahili King</small>
+            <p>Jeden z początków mojego zainteresowania huną — zaproszenie do uważności i łączenia praktyki duchowej z codziennym, miejskim życiem.</p>
+          </article>
+          <article class="ksiazka">
+            <img src="https://staticl.poczytaj.pl/88000/natychmiastowe-uzdrawianie-serge-kahili-king,88287-l.jpg" alt="Okładka: Natychmiastowe uzdrawianie" loading="lazy" width="300" height="450">
+            <b>Natychmiastowe uzdrawianie</b><small>Serge Kahili King</small>
+            <p>Kolejny krok w poznawaniu tego podejścia. Ćwiczenia z niej traktuję jako materiał do własnej praktyki i refleksji.</p>
+          </article>
+          <article class="ksiazka">
+            <img src="https://bigimg.taniaksiazka.pl/images/popups/413/kos61.jpg" alt="Okładka: Bądź mistrzem ukrytego ja" loading="lazy" width="300" height="450">
+            <b>Bądź mistrzem ukrytego ja</b><small>Serge Kahili King</small>
+            <p>Zachęta do poznawania własnych przekonań, nawyków i reakcji — i tego, jak wpływają na codzienne wybory.</p>
+          </article>
+          <article class="ksiazka">
+            <img src="https://cf-tk.statiki.pl/images/large-x2/C08/9788368516180.webp" alt="Okładka: Nie musisz. Jak uwolnić się od wewnętrznej presji" loading="lazy" width="300" height="450">
+            <b>Nie musisz</b><small>Armen Mekhakyan</small>
+            <p>O wewnętrznej presji i oczekiwaniach otoczenia. Inspiracja do szukania spokoju i autentyczności.</p>
+          </article>
+          <article class="ksiazka">
+            <img src="https://ecsmedia.pl/c/radykalne-wybaczanie-b-iext197713141.jpg" alt="Okładka: Radykalne wybaczanie" loading="lazy" width="300" height="450">
+            <b>Radykalne wybaczanie</b><small>Colin C. Tipping</small>
+            <p>Ważna po rozwodzie. Technikę trzech listów proponuję jako ćwiczenie między spotkaniami DebugowanieCienia.</p>
+          </article>
         </div>
       </div>
+    </section>
 
-      <!-- Main -->
-      <br />
-      <main>
-        <!-- Welcome section -->
-        <section class="tm-welcome">
-          <div class="row">
-            <div class="col-12">
-              <h2 class="tm-section-header tm-header-floating">Moja droga: IT, świadomość i zdrowie</h2>
+    <!-- ===== 02 NaZdrowiePL ===== -->
+    <section class="sekcja nazdrowie" id="nazdrowie" aria-labelledby="nazdrowie-tytul">
+      <div class="wrap">
+        <div class="naglowek">
+          <span class="nr">02 · Kanał YouTube</span>
+          <h2 id="nazdrowie-tytul">NaZdrowiePL — rośliny, jedzenie i zdrowie</h2>
+          <p>
+            Wspólnie z <strong>Janem Szczepańskim</strong> i <strong>Bożeną Ryczkowską</strong>
+            prowadzę kanał <strong>NaZdrowiePL</strong>. Pokazujemy zioła i rośliny, zaglądamy
+            do dawnych receptur, gotujemy i sprawdzamy, co z wiedzy naszych przodków może
+            przydać się dzisiaj. Bożena jest moją mentorką w dziedzinie medycyny
+            i pomysłodawczynią kanału.
+          </p>
+        </div>
+        <div class="kanal">
+          <div>
+            <div class="wideo">
+              <iframe src="https://www.youtube-nocookie.com/embed/videoseries?list=UU_JnYb_ph4xOU39twzTz4Qw"
+                title="NaZdrowiePL – najnowszy odcinek" loading="lazy"
+                allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+            </div>
+            <div class="akcje">
+              <a class="btn btn-yt" href="https://www.youtube.com/@NazdrowiePL?sub_confirmation=1" target="_blank" rel="noopener"><i class="fab fa-youtube" aria-hidden="true"></i> Subskrybuj kanał</a>
+              <a class="btn btn-green" href="nazdrowiepl.html">Wszystkie odcinki i o kanale</a>
             </div>
           </div>
-          <section class="nazdrowie-feature" aria-labelledby="nazdrowie-title">
-            <div class="nazdrowie-feature-inner">
-              <span class="nazdrowie-label">Mój najnowszy projekt · Kanał YouTube</span>
-              <h3 id="nazdrowie-title">NaZdrowiePL — rośliny, jedzenie i zdrowie</h3>
-              <p>
-                Wspólnie z <strong>Janem Szczepańskim</strong> i <strong>Bożeną Ryczkowską</strong>
-                prowadzę kanał YouTube <strong>NaZdrowiePL</strong>. Pokazujemy zioła i rośliny,
-                zaglądamy do dawnych receptur, gotujemy i sprawdzamy, co z wiedzy naszych
-                przodków może przydać się dzisiaj. Bożena jest moją mentorką w dziedzinie
-                medycyny i pomysłodawczynią kanału.
-              </p>
-              <div class="nz-video" style="margin: 8px 0 22px;">
-                <iframe
-                  src="https://www.youtube-nocookie.com/embed/videoseries?list=UU_JnYb_ph4xOU39twzTz4Qw"
-                  title="NaZdrowiePL – najnowszy odcinek" loading="lazy"
-                  allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
-                  referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
-              </div>
-              <div class="nz-actions">
-                <a class="nz-btn nz-btn-yt" href="https://www.youtube.com/@NazdrowiePL?sub_confirmation=1" target="_blank" rel="noopener"><i class="fab fa-youtube" aria-hidden="true"></i> Subskrybuj kanał</a>
-                <a class="nazdrowie-button" href="nazdrowiepl.html">Wszystkie odcinki i o kanale</a>
-              </div>
-            </div>
-          </section>
-
-          <div class="row tm-welcome-row">
-            <div class="tm-about">
-              <div class="col-12 tm-media tm-media-v-center">
-                <i class="fab fa-5x fa-first-order-alt tm-about-icon" aria-hidden="true"></i>
-                <div>
-                  <h3>Od technologii do pracy z człowiekiem</h3>
-                  <p>
-                    Nazywam się <strong>Patryk Teledziński</strong>. Pochodzę z Warszawy
-                    i mam ponad 16 lat doświadczenia w branży IT. Jako specjalista
-                    zapewnienia jakości oprogramowania współpracowałem z wieloma
-                    firmami technologicznymi. Więcej o tej części mojej drogi
-                    znajdziesz na <a href="https://pl.linkedin.com/in/patryk-teledzinski" target="_blank" rel="noopener noreferrer">moim profilu na LinkedIn</a>.
-                  </p>
-                  <p>
-                    W pracy z technologią zależało mi na tym, by ułatwiać ludziom życie.
-                    Testowanie nauczyło mnie uważności, zadawania pytań i szukania
-                    przyczyn problemów. Z czasem coraz bardziej interesowało mnie
-                    również to, jak myślimy, przeżywamy emocje i podejmujemy decyzje.
-                  </p>
-                  <p>
-                    Po pandemii i przejściu na pracę zdalną postanowiłem zmienić rytm
-                    codzienności. Przeprowadziłem się do Krępy pod Piasecznem.
-                    Bliskość lasu, rąbanie drewna i bieganie boso przez cały rok
-                    pomogły mi na nowo docenić prostotę i kontakt z naturą.
-                  </p>
-                  <p>
-                    W tym czasie zacząłem zgłębiać hunę i praktyki szamańskie.
-                    Tak powstał <strong>Szaman z IT</strong> — nazwa, która łączy
-                    moje doświadczenie analityczne z intuicją, wyobraźnią
-                    i zainteresowaniem ludzką świadomością. Dziś tę drogę rozwijam
-                    także poprzez współtworzenie kanału <a href="nazdrowiepl.html">NaZdrowiePL</a>.
-                  </p>
-                </div>
-              </div>
-
-              <div class="col-12 tm-media tm-media-v-center">
-                <i class="fas fa-5x fa-wind tm-about-icon" aria-hidden="true"></i>
-                <div>
-                  <h3>Huna i moi nauczyciele</h3>
-                  <p>
-                    Ważnym początkiem była dla mnie książka <strong>„Szaman miejski”</strong>
-                    Serge’a Kahili Kinga. Odnalazłem w niej inspirację do poznawania
-                    praktyk szamańskich w zwykłej, miejskiej codzienności.
-                  </p>
-                  <p>
-                    Później sięgnąłem po <strong>„Natychmiastowe uzdrawianie”</strong>
-                    i <strong>„Bądź mistrzem ukrytego ja”</strong>. Opisane w nich
-                    ćwiczenia stały się dla mnie punktem wyjścia do pracy
-                    z uwagą, wyobraźnią i własnymi reakcjami.
-                  </p>
-                  <p>
-                    Poszukiwania zaprowadziły mnie na cotygodniowe środowe spotkania
-                    online z Serge’em Kahili Kingiem. Uczestniczę w nich, zadaję
-                    pytania i uczę się bezpośrednio od autora książek, które
-                    zainspirowały mnie do dalszej praktyki.
-                  </p>
-                </div>
-              </div>
-
-              <div class="col-12 tm-media tm-media-v-center">
-                <i class="fas fa-5x fa-air-freshener tm-about-icon" aria-hidden="true"></i>
-                <div>
-                  <h3>Natura, spotkania i ceremonia bani</h3>
-                  <p>
-                    Las stał się dla mnie także miejscem ważnych spotkań.
-                    To tam poznałem <strong>Andreia Lvouskiego</strong>, szamana
-                    z Białorusi prowadzącego ceremonie bani.
-                  </p>
-                  <p>
-                    Nasze rozmowy przerodziły się we współpracę przy weekendowych
-                    ceremoniach. U boku Andreia poznaję tę tradycję od strony
-                    praktycznej i duchowej. Jest moim nauczycielem — parmistrzem —
-                    od którego uczę się prowadzenia ceremonii i towarzyszenia
-                    ich uczestnikom.
-                  </p>
-                </div>
-              </div>
-
-              <div class="col-12 tm-media tm-media-v-center">
-                <i class="fas fa-5x fa-fire-alt tm-about-icon" aria-hidden="true"></i>
-                <div>
-                  <h3>DebugowanieCienia — praca z emocjami i wyobraźnią</h3>
-                  <p>
-                    Kolejnym etapem mojej drogi stało się <strong>DebugowanieCienia</strong>.
-                    Nazywam tak indywidualną pracę z emocjami, wyobraźnią i tymi
-                    aspektami siebie, które trudno nam zauważyć lub zaakceptować.
-                  </p>
-                  <p>
-                    Podczas spotkań korzystam z rozmowy, wizualizacji i intuicji.
-                    Wspólnie przyglądamy się powracającym schematom, wewnętrznym
-                    napięciom i znaczeniom, jakie nadajesz swoim doświadczeniom.
-                    Analityczna uważność wyniesiona z IT pomaga mi zadawać pytania
-                    i porządkować to, co pojawia się w rozmowie.
-                  </p>
-                  <p>
-                    Zależy mi na stworzeniu przestrzeni, w której możesz lepiej
-                    poznać siebie, nazwać swoje potrzeby i poszukać własnego
-                    kierunku. Więcej o tym podejściu przeczytasz na stronie
-                    <a href="debugowaniecienia.html">DebugowanieCienia</a>.
-                  </p>
-                </div>
-              </div>
-
-              <div class="col-12 tm-media tm-media-v-center">
-                <i class="fas fa-5x fa-brain tm-about-icon" aria-hidden="true"></i>
-                <div>
-                  <h3>Jak wygląda pierwsze spotkanie</h3>
-                  <p>
-                    Zaczynamy od poznania Twojej historii i tego, z czym przychodzisz.
-                    Dostosowujemy tempo pracy do Twojej gotowości. Każde spotkanie
-                    przebiega inaczej, ale zwykle obejmuje kilka etapów.
-                  </p>
-                  <p>
-                    <strong>1. Rozmowa i określenie intencji</strong><br />
-                    Opowiadasz o swojej sytuacji, potrzebach i tym, czemu chcesz
-                    się przyjrzeć. Wspólnie ustalamy kierunek spotkania.
-                  </p>
-                  <p>
-                    <strong>2. Wyciszenie i skupienie uwagi</strong><br />
-                    Poświęcamy chwilę na uspokojenie i zauważenie tego, co czujesz.
-                    To czas, by skierować uwagę na własne doświadczenie.
-                  </p>
-                  <p>
-                    <strong>3. Praca z wyobraźnią i emocjami</strong><br />
-                    Korzystamy z wizualizacji i przyglądamy się pojawiającym się
-                    obrazom, skojarzeniom oraz emocjom. Szukamy znaczeń, które
-                    są istotne dla Ciebie.
-                  </p>
-                  <p>
-                    <strong>4. Podsumowanie i dalsze kroki</strong><br />
-                    Wracamy do najważniejszych spostrzeżeń i rozmawiamy o tym,
-                    jak możesz wykorzystać je w codzienności. Jeśli jest to
-                    pomocne, proponuję ćwiczenie do samodzielnej refleksji.
-                  </p>
-                </div>
-              </div>
-
-              <div class="col-12 tm-media tm-media-v-center">
-                <i class="fas fa-5x fa-heart tm-about-icon" aria-hidden="true"></i>
-                <div>
-                  <h3>Z czym możesz do mnie przyjść</h3>
-                  <p>
-                    Spotykam osoby pracujące w firmach, przedsiębiorców i ludzi
-                    poszukujących własnej drogi rozwoju. Często łączy ich potrzeba
-                    zatrzymania się i lepszego zrozumienia siebie.
-                  </p>
-                  <p>
-                    Możesz chcieć przyjrzeć się powtarzającym się schematom w relacjach,
-                    poczuciu utknięcia w pracy lub życiu, trudnym emocjom albo
-                    oczekiwaniom, które oddalają Cię od własnych potrzeb.
-                    Punktem wyjścia może być też zwykła ciekawość siebie.
-                  </p>
-                  <p>
-                    Łączę analityczne myślenie z otwartością na intuicję i wyobraźnię.
-                    Ważne są dla mnie uważna rozmowa, szacunek dla Twojego
-                    doświadczenia i przestrzeń na własne odpowiedzi.
-                  </p>
-                  <p>
-                    Jeśli to podejście jest Ci bliskie, <a href="kontakt.html">napisz do mnie</a>.
-                    Porozmawiamy o tym, czego szukasz i jak mogłoby wyglądać nasze spotkanie.
-                  </p>
-                </div>
-              </div>
-
-            </div>
-          </div>
-
-          <div class="row tm-welcome-row-2">
-            <div class="col-12">
-              <h2 class="tm-section-header tm-section-header-small mb-4">
-                Książki, które towarzyszą mojej drodze
-              </h2>
-            </div>
-            <!-- Książka 1 -->
-            <div
-              class="row tm-welcome-row-2"
-              style="margin-top: 30px; align-items: center"
-            >
-              <div class="col-lg-6 mb-4 text-center">
-                <img
-                  src="https://bigimg.taniaksiazka.pl/images/popups/8D2/50941802311KS.jpg"
-                  alt="Szaman miejski"
-                  style="
-                    max-width: 100%;
-                    border-radius: 12px;
-                    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.15);
-                  "
-                />
-              </div>
-              <div class="col-lg-6 mb-4">
-                <h3 style="margin-bottom: 8px">Szaman miejski</h3>
-                <h5 style="margin-bottom: 15px; color: #555">
-                  autor: Serge Kahili King
-                </h5>
-                <p>
-                  „Szaman miejski” był jednym z początków mojego zainteresowania huną.
-                  Czytałem go jako zaproszenie do większej uważności i odkrywania
-                  własnego sposobu pracy z wyobraźnią.
-                </p>
-                <p>
-                  Wracam do tej książki jako do inspiracji do łączenia praktyki
-                  duchowej z codziennym życiem, także w otoczeniu technologii.
-                </p>
-              </div>
-            </div>
-
-            <!-- Książka 2 -->
-            <div
-              class="row tm-welcome-row-2"
-              style="margin-top: 50px; align-items: center"
-            >
-              <div class="col-lg-6 mb-4 text-center">
-                <img
-                  src="https://staticl.poczytaj.pl/88000/natychmiastowe-uzdrawianie-serge-kahili-king,88287-l.jpg"
-                  alt="Natychmiastowe uzdrawianie"
-                  style="
-                    max-width: 100%;
-                    border-radius: 12px;
-                    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.15);
-                  "
-                />
-              </div>
-              <div class="col-lg-6 mb-4">
-                <h3 style="margin-bottom: 8px">Natychmiastowe uzdrawianie</h3>
-                <h5 style="margin-bottom: 15px; color: #555">
-                  autor: Serge Kahili King
-                </h5>
-                <p>
-                  Ta książka była dla mnie kolejnym krokiem w poznawaniu podejścia
-                  Serge’a Kahili Kinga. Zainspirowała mnie do przyglądania się
-                  związkom między uwagą, napięciem i sposobem przeżywania emocji.
-                </p>
-                <p>
-                  Opisane w niej ćwiczenia potraktowałem jako materiał do własnej
-                  praktyki i refleksji nad tym, jak towarzyszyć innym z większą uważnością.
-                </p>
-              </div>
-            </div>
-
-            <!-- Książka 3 -->
-            <div
-              class="row tm-welcome-row-2"
-              style="margin-top: 50px; align-items: center"
-            >
-              <div class="col-lg-6 mb-4 text-center">
-                <img
-                  src="https://bigimg.taniaksiazka.pl/images/popups/413/kos61.jpg"
-                  alt="Bądź mistrzem ukrytego ja"
-                  style="
-                    max-width: 100%;
-                    border-radius: 12px;
-                    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.15);
-                  "
-                />
-              </div>
-              <div class="col-lg-6 mb-4">
-                <h3 style="margin-bottom: 8px">Bądź mistrzem ukrytego ja</h3>
-                <h5 style="margin-bottom: 15px; color: #555">
-                  autor: Serge Kahili King
-                </h5>
-                <p>
-                  Lektura zachęciła mnie do poznawania własnych przekonań,
-                  nawyków i reakcji. Stała się okazją do zastanowienia się,
-                  jak wpływają one na codzienne wybory.
-                </p>
-                <p>
-                  To jedna z inspiracji, do których odwołuję się w pracy
-                  z wyobraźnią i podczas rozmów o tym, co trudno w sobie dostrzec.
-                </p>
-              </div>
-            </div>
-
-            <!-- Książka 4 -->
-            <div
-              class="row tm-welcome-row-2"
-              style="margin-top: 50px; align-items: center"
-            >
-              <div class="col-lg-6 mb-4 text-center">
-                <img
-                  src="https://cf-tk.statiki.pl/images/large-x2/C08/9788368516180.webp"
-                  alt="Nie musisz. Jak uwolnić się od wewnętrznej presji"
-                  style="
-                    max-width: 100%;
-                    border-radius: 12px;
-                    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.15);
-                  "
-                />
-              </div>
-              <div class="col-lg-6 mb-4">
-                <h3 style="margin-bottom: 8px">
-                  Nie musisz. Jak uwolnić się od wewnętrznej presji
-                </h3>
-                <h5 style="margin-bottom: 15px; color: #555">
-                  autor: Mekhakyan Armen
-                </h5>
-                <p>
-                  Ta książka skłoniła mnie do refleksji nad wewnętrzną presją
-                  i oczekiwaniami, które przyjmujemy od otoczenia. Pomogła mi
-                  przyjrzeć się temu, ile miejsca zostawiam na własne potrzeby.
-                </p>
-                <p>
-                  Jest dla mnie inspiracją do szukania większego spokoju
-                  i autentyczności — zarówno w codzienności, jak i w spotkaniach z ludźmi.
-                </p>
-              </div>
-            </div>
-
-            <!-- Książka 5 -->
-            <div
-              class="row tm-welcome-row-2"
-              style="margin-top: 50px; align-items: center"
-            >
-              <div class="col-lg-6 mb-4 text-center">
-                <img
-                  src="https://ecsmedia.pl/c/radykalne-wybaczanie-b-iext197713141.jpg"
-                  alt="Radykalne wybaczanie"
-                  style="
-                    max-width: 100%;
-                    border-radius: 12px;
-                    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.15);
-                  "
-                />
-              </div>
-              <div class="col-lg-6 mb-4">
-                <h3 style="margin-bottom: 8px">Radykalne wybaczanie</h3>
-                <h5 style="margin-bottom: 15px; color: #555">
-                  autor: Colin C. Tipping
-                </h5>
-                <p>
-                  „Radykalne wybaczanie” odegrało ważną rolę w moim życiu po rozwodzie.
-                  Pomogło mi spojrzeć na własną historię z innej perspektywy
-                  i rozpocząć osobistą pracę nad wybaczaniem sobie oraz innym.
-                </p>
-                <p>
-                  Szczególnie bliska jest mi opisana w książce technika trzech listów.
-                  Wykorzystuję ją jako ćwiczenie do refleksji, które proponuję
-                  również osobom chcącym kontynuować pracę między spotkaniami
-                  DebugowanieCienia.
-                </p>
-              </div>
-            </div>
-          </div>
-        </section>
-
-        <!-- Footer / Scroll Section -->
-        <section
-          style="
-            background: #fff;
-            padding: 40px 20px;
-            text-align: center;
-            font-family: &quot;Open Sans&quot;, sans-serif;
-          "
-        >
-          <div style="margin-bottom: 20px">
-            <ul
-              style="
-                list-style: none;
-                padding: 0;
-                margin: 0 0 15px 0;
-                display: flex;
-                justify-content: center;
-                gap: 20px;
-                flex-wrap: wrap;
-              "
-            >
-              <!-- Powrót na górę bieżącej strony -->
-              <li>
-                <a
-                  href="#top"
-                  class="footer-link"
-                  style="color: #222; text-decoration: none; font-weight: 600"
-                  >⬆️ Góra strony</a
-                >
-              </li>
-
-              <!-- Linki w zadanej kolejności -->
-              <li>
-                <a
-                  href="index.html"
-                  class="footer-link"
-                  style="color: #222; text-decoration: none; font-weight: 600"
-                  >O mnie</a
-                >
-              </li>
-              <li><a href="nazdrowiepl.html" class="footer-link" style="color:#222; text-decoration:none; font-weight:600;">NaZdrowiePL</a></li>
-              <li>
-                <a
-                  href="wspolpraca.html"
-                  class="footer-link"
-                  style="color: #222; text-decoration: none; font-weight: 600"
-                  >Współpraca</a
-                >
-              </li>
-              <li>
-                <a
-                  href="debugowaniecienia.html"
-                  class="footer-link"
-                  style="color: #222; text-decoration: none; font-weight: 600"
-                  >DebugowanieCienia</a
-                >
-              </li>
-              <li>
-                <a
-                  href="kontakt.html"
-                  class="footer-link"
-                  style="color: #222; text-decoration: none; font-weight: 600"
-                  >Kontakt</a
-                >
-              </li>
+          <div class="odcinki">
+            <h3>Ostatnie odcinki</h3>
+            <a class="odcinek" href="https://www.youtube.com/watch?v=mtT4s6LlW2I" target="_blank" rel="noopener">
+              <img src="https://i.ytimg.com/vi/mtT4s6LlW2I/mqdefault.jpg" alt="" loading="lazy" width="320" height="180">
+              <span><small>Odcinek 7</small><b>Pasta do zębów</b></span>
+            </a>
+            <a class="odcinek" href="https://www.youtube.com/watch?v=pMQXIP_jAgM" target="_blank" rel="noopener">
+              <img src="https://i.ytimg.com/vi/pMQXIP_jAgM/mqdefault.jpg" alt="" loading="lazy" width="320" height="180">
+              <span><small>Odcinek 6</small><b>Kasza jaglana</b></span>
+            </a>
+            <a class="odcinek" href="https://www.youtube.com/watch?v=6OsJloQPmlo" target="_blank" rel="noopener">
+              <img src="https://i.ytimg.com/vi/6OsJloQPmlo/mqdefault.jpg" alt="" loading="lazy" width="320" height="180">
+              <span><small>Odcinek 5</small><b>Nuggetsy z boczniaka</b></span>
+            </a>
+            <a class="odcinek" href="https://www.youtube.com/watch?v=9va2h5RbpeQ" target="_blank" rel="noopener">
+              <img src="https://i.ytimg.com/vi/9va2h5RbpeQ/mqdefault.jpg" alt="" loading="lazy" width="320" height="180">
+              <span><small>Odcinek 4</small><b>Chleba naszego powszedniego</b></span>
+            </a>
+            <ul class="prowadzacy" aria-label="Prowadzący">
+              <li>Bożena Ryczkowska</li><li>Jan Szczepański</li><li>Patryk Teledziński</li>
             </ul>
           </div>
+        </div>
+        <p class="uwaga">Materiały mają charakter edukacyjny i informacyjny i nie zastępują indywidualnej porady medycznej.</p>
+      </div>
+    </section>
 
-          <!-- Yin-Yang spinning -->
-          <div style="font-size: 50px; margin-bottom: 15px">
-            <span
-              id="yinYang"
-              style="display: inline-block; transform-origin: center"
-              >☯</span
-            >
-          </div>
-
-          <p style="color: #555; font-size: 14px; margin-top: 0">
-            &copy; 2026 Szaman z IT – Patryk Teledziński
+    <!-- ===== 03 Gry ===== -->
+    <section class="sekcja gry" id="gry" aria-labelledby="gry-tytul">
+      <div class="tasma" aria-hidden="true"></div>
+      <div class="wrap">
+        <div class="naglowek">
+          <span class="w-budowie"><i class="fas fa-hard-hat" aria-hidden="true"></i> W budowie</span><br>
+          <span class="nr">03 · Gry</span>
+          <h2 id="gry-tytul">Gry Szamana z IT</h2>
+          <p>
+            Mój najświeższy projekt: proste gry przeglądarkowe z humorem, młodzieżowym slangiem
+            i Warszawą w tle. Postacie rysuję sam, a kod i grafikę tworzę z pomocą sztucznej
+            inteligencji. Pierwsza gra już działa — kolejne są w drodze.
           </p>
-        </section>
+        </div>
 
-        <script>
-          // Smooth scroll tylko dla linku do #top
-          const topLink = document.querySelector('.footer-link[href="#top"]');
-          topLink.addEventListener("click", (e) => {
-            e.preventDefault();
-            window.scrollTo({ top: 0, behavior: "smooth" });
-          });
+        <div class="gry-siatka">
+          <article class="gra">
+            <div class="okladka">
+              <img src="img/hulaj-brokul-960.webp" width="960" height="540" alt="Hulaj Brokuł – chłopak z fryzurą-brokułem na hulajnodze elektrycznej w Warszawie" loading="lazy">
+              <span class="dostepna">Zagraj teraz</span>
+            </div>
+            <div class="opis">
+              <h3>Hulaj Brokuł</h3>
+              <ul class="cechy">
+                <li>Za darmo</li><li>W przeglądarce</li><li>Komputer i telefon</li><li>PL / EN</li>
+              </ul>
+              <p>
+                Chłopak z zieloną fryzurą-brokułem pędzi na hulajnodze elektrycznej przez
+                Warszawę. Siedem poziomów to siedem lat: od lockdownu, przez krypto szał
+                i boom AI, aż po upały i finałowego bossa — Unca, który rzuca kapciami.
+              </p>
+              <div class="lata" aria-label="Poziomy gry">
+                <span>2020</span><span>2021</span><span>2022</span><span>2023</span><span>2024</span><span>2025</span><span>2026</span>
+              </div>
+              <a class="btn btn-lime" href="https://pakier.itch.io/hulaj-brokul" target="_blank" rel="noopener"><i class="fas fa-play" aria-hidden="true"></i> Zagraj za darmo na itch.io</a>
+            </div>
+          </article>
 
-          // Yin-Yang rotation animation
-          const yinYang = document.getElementById("yinYang");
-          let angle = 0;
-          setInterval(() => {
-            angle += 2; // degrees per frame
-            yinYang.style.transform = `rotate(${angle}deg)`;
-          }, 30);
-        </script>
-      </main>
+          <div class="gry-bok">
+            <div class="karta-wkrotce">
+              <i class="fas fa-hammer ikona" aria-hidden="true"></i>
+              <h3>Kolejna gra</h3>
+              <p>Jest w produkcji. Znów krótko, zabawnie i do zagrania od razu w przeglądarce.</p>
+            </div>
+            <div class="karta-sklep">
+              <h3>Bluzy z Brokułem</h3>
+              <p>Nadruki z bohaterami gry — z kodem QR, który prowadzi prosto do zabawy.</p>
+              <span class="wkrotce">Wkrótce sklep</span>
+              <img src="img/hulaj-brokul-postac.webp" width="296" height="520" alt="" loading="lazy">
+            </div>
+          </div>
+        </div>
+        <p class="przypis">Osobna strona z grami i sklepem jest w przygotowaniu.</p>
+      </div>
+    </section>
+
+    <!-- ===== Kontakt ===== -->
+    <section class="sekcja kontakt" aria-labelledby="kontakt-tytul">
+      <div class="wrap">
+        <h2 id="kontakt-tytul">Porozmawiajmy</h2>
+        <p>Chcesz umówić spotkanie, zaproponować temat odcinka albo współpracę? Napisz — odpowiadam osobiście.</p>
+        <div class="akcje">
+          <a class="btn btn-brand" href="kontakt.html"><i class="fas fa-envelope" aria-hidden="true"></i> Kontakt</a>
+          <a class="btn btn-ghost" href="wspolpraca.html"><i class="fas fa-handshake" aria-hidden="true"></i> Współpraca</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="stopka">
+    <div class="wrap">
+      <ul>
+        <li><a href="#top">⬆️ Góra strony</a></li>
+        <li><a href="#o-mnie">O mnie</a></li>
+        <li><a href="nazdrowiepl.html">NaZdrowiePL</a></li>
+        <li><a href="#gry">Gry</a></li>
+        <li><a href="wspolpraca.html">Współpraca</a></li>
+        <li><a href="debugowaniecienia.html">DebugowanieCienia</a></li>
+        <li><a href="kontakt.html">Kontakt</a></li>
+      </ul>
+      <div class="yinyang" aria-hidden="true">☯</div>
+      <p>&copy; 2026 Szaman z IT – Patryk Teledziński</p>
     </div>
-    <script src="js/jquery-3.4.1.min.js"></script>
-    <script src="slick/slick.min.js"></script>
-    <script src="js/bootstrap.min.js"></script>
-    <script src="js/templatemo-script.js"></script>
-  </body>
+  </footer>
+
+  <script src="js/strona.js"></script>
+</body>
 </html>
