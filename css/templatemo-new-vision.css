@@ -109,7 +109,8 @@ p {
 }
 
 .tm-about-bg {
-    background-image: url(../img/new-vision-02.jpg);
+    background-image: url(../img/szaman-it-1600.webp);
+    background-position: center 8% !important;
     background-repeat: no-repeat;
     background-position: center center;
     background-size: cover;
