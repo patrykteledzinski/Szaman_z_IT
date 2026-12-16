@@ -109,8 +109,11 @@ p {
 }
 
 .tm-about-bg {
-    background-image: url(../img/szaman-it-1600.webp);
-    background-position: center 8% !important;
+    background-image: url(../img/nazdrowie-platforma.webp);
+    background-position: center !important;
+    aspect-ratio: 1376 / 768;
+    height: auto !important;
+    min-height: 0 !important;
     background-repeat: no-repeat;
     background-position: center center;
     background-size: cover;
@@ -875,4 +878,9 @@ figure.effect-zoe:hover p.icon-links a:first-child {
 }
 @media (min-width: 992px) and (max-width: 1199px) {
     .tm-nav-link { padding: 25px 8px; margin-left: 0; font-size: .98rem; }
+}
+
+/* Współpraca: na telefonie kwadratowa wersja grafiki NaZdrowie */
+@media (max-width: 568px) {
+    .tm-about-bg { background-image: url(../img/nazdrowie-platforma-kwadrat.webp); aspect-ratio: 1 / 1; }
 }
