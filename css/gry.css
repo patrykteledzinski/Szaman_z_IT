@@ -1,0 +1,73 @@
+/* Podstrona Gry (strona główna: index.html / eng/index.html): gra w ramce i bluza z Brokułem.
+   Korzysta ze zmiennych i przycisków z naglowek.css i strona.css. */
+
+.gry-strona { background: radial-gradient(1200px 520px at 85% -10%, #26324a 0%, transparent 60%), var(--night); color: #d9dce4; position: relative; padding: 64px 0 80px; }
+.gry-strona .naglowek { margin-bottom: 32px; }
+.gry-strona .naglowek .nr { color: var(--lime); }
+.gry-strona h1 { font-family: Bungee, Nunito, sans-serif; font-weight: 400; color: var(--lime); letter-spacing: .01em; font-size: clamp(2rem, 5vw, 3.4rem); margin: 0 0 .4em; }
+.gry-strona .naglowek p { color: #aeb4c2; font-size: 1.08rem; }
+
+/* Gra */
+.gra-duza { border-radius: 22px; overflow: hidden; background: var(--night-2); border: 1px solid #2c3140; }
+.ekran { position: relative; aspect-ratio: 16 / 9; background: #000; }
+.ekran iframe { position: absolute; inset: 0; width: 100%; height: 100%; border: 0; display: block; }
+.start { position: absolute; inset: 0; width: 100%; height: 100%; padding: 0; border: 0; cursor: pointer; background: #000; display: block; }
+.start img { width: 100%; height: 100%; object-fit: cover; opacity: .82; transition: opacity .2s, transform .4s; }
+.start:hover img { opacity: .95; transform: scale(1.015); }
+.start .graj { position: absolute; left: 50%; top: 50%; transform: translate(-50%, -50%); display: inline-flex; align-items: center; gap: 12px; padding: 16px 30px; border-radius: 999px; background: var(--lime); color: var(--night); font: 400 clamp(1rem, 2.4vw, 1.5rem) Bungee, Nunito, sans-serif; box-shadow: 0 10px 40px rgba(0, 0, 0, .45); white-space: nowrap; }
+.start:hover .graj { background: #c9ff5a; }
+.gra-info { display: grid; grid-template-columns: 1.5fr 1fr; gap: 28px; padding: 26px 28px 28px; }
+.gra-info h2 { font-family: Bungee, Nunito, sans-serif; font-weight: 400; color: #fff; font-size: 1.8rem; margin-bottom: 10px; }
+.gra-info p { color: #c3c8d3; font-size: .98rem; }
+.gra-info .akcje { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 4px; }
+.btn-ciemny { background: #2a2f3d; color: #e7eaf0; }
+.btn-ciemny:hover { background: #363c4e; color: #fff; }
+.sterowanie { list-style: none; margin: 0; padding: 18px 20px; border-radius: 16px; background: #232838; display: grid; gap: 10px; font-size: .92rem; color: #c3c8d3; align-content: start; }
+.sterowanie h3 { font-size: .8rem; letter-spacing: .1em; text-transform: uppercase; color: var(--lime); margin: 0 0 2px; font-weight: 800; }
+.sterowanie b { color: #fff; }
+kbd { display: inline-block; font: 800 .78rem Nunito, sans-serif; padding: 1px 7px; border-radius: 6px; background: #12141b; border: 1px solid #3a4052; color: #fff; }
+
+.wkrotce-gra { margin-top: 22px; border-radius: 22px; padding: 22px 24px; border: 2px dashed #3a4052; display: flex; gap: 16px; align-items: center; }
+.wkrotce-gra i { font-size: 1.6rem; color: var(--lime); }
+.wkrotce-gra h3 { color: #fff; font-size: 1.15rem; font-weight: 800; margin: 0 0 2px; }
+.wkrotce-gra p { color: #aeb4c2; font-size: .94rem; margin: 0; }
+
+/* Bluza */
+.merch { background: var(--cream); }
+.merch .naglowek .nr { color: #d9560a; }
+.merch .naglowek h2 { color: var(--brand-dark); }
+.produkt { display: grid; grid-template-columns: 1fr 1fr; gap: 40px; align-items: start; }
+.scena { background: linear-gradient(#24243a, #1a1a28); border-radius: 22px; padding: 26px 13% 18px; }
+.bluza { position: relative; width: 100%; aspect-ratio: 400 / 460; }
+.bluza svg { position: absolute; inset: 0; width: 100%; height: 100%; }
+.bluza .nadruk { position: absolute; object-fit: contain; }
+.bluza .nadruk.przod { left: 31%; top: 27%; width: 38%; height: 49%; }
+.bluza .nadruk.tyl { left: 24%; top: 23%; width: 52%; height: 43%; object-position: top; }
+.przelacz { display: flex; justify-content: center; gap: 6px; margin-top: 14px; }
+.wybor { display: flex; flex-wrap: wrap; gap: 8px; margin: 0 0 18px; }
+.przelacz button, .wybor button { font: 800 .92rem Nunito, sans-serif; background: #fff; color: var(--ink); border: 2px solid var(--line); border-radius: 12px; padding: 7px 15px; cursor: pointer; display: inline-flex; align-items: center; gap: 8px; }
+.przelacz button { background: #232333; color: #dde; border-color: #34344a; }
+.przelacz button[aria-pressed="true"] { background: var(--lime); color: var(--night); border-color: var(--lime); }
+.wybor button[aria-pressed="true"] { border-color: var(--brand-dark); background: var(--brand-dark); color: #fff; }
+.kropka { width: 16px; height: 16px; border-radius: 50%; border: 1px solid rgba(0, 0, 0, .25); display: inline-block; }
+.opis-bluzy h3 { font-size: 1.6rem; font-weight: 800; color: var(--brand-dark); margin-bottom: 8px; }
+.opis-bluzy p { color: var(--muted); }
+.opis-bluzy .etykieta { font-size: .78rem; font-weight: 800; letter-spacing: .1em; text-transform: uppercase; color: var(--muted); margin: 0 0 8px; }
+.cechy-bluzy { list-style: none; padding: 0; margin: 0 0 22px; display: grid; gap: 8px; }
+.cechy-bluzy li { display: flex; gap: 10px; align-items: baseline; }
+.cechy-bluzy i { color: #d9560a; width: 18px; text-align: center; }
+.kup { display: flex; align-items: center; gap: 18px; flex-wrap: wrap; padding-top: 18px; border-top: 1px solid var(--line); }
+.cena { font-size: 2rem; font-weight: 800; color: var(--brand-dark); }
+.btn-pomarancz { background: var(--orange); color: #fff; }
+.btn[disabled] { opacity: .55; cursor: not-allowed; transform: none; }
+.przypis-sklep { margin-top: 12px; font-size: .88rem; color: var(--muted); }
+
+@media (max-width: 900px) {
+  .gra-info, .produkt { grid-template-columns: 1fr; }
+  .gry-strona { padding: 44px 0 60px; }
+}
+@media (max-width: 560px) {
+  .gry-strona > .wrap { padding: 0 12px; }
+  .gra-info { padding: 20px 18px 22px; }
+  .start .graj { padding: 12px 22px; }
+}

@@ -1,0 +1,80 @@
+/* Wspólny nagłówek i stopka nowego wyglądu – strona główna i podstrony.
+   Reguły są zawężone do .top i .stopka, żeby nie psuć starych podstron (Bootstrap). */
+
+:root {
+  --ink: #1b2433;
+  --muted: #5b6575;
+  --brand: #1f468f;
+  --brand-dark: #16336b;
+  --brand-soft: #e9eef8;
+  --cream: #f7f4ee;
+  --line: #e3ded3;
+  --green: #315f48;
+  --green-dark: #244b38;
+  --green-soft: #edf5f1;
+  --yt: #c4302b;
+  --night: #12141b;
+  --night-2: #1c1f29;
+  --lime: #b6f23a;
+  --orange: #ff7a1a;
+  --radius: 18px;
+  --shadow: 0 10px 30px rgba(27, 36, 51, .10);
+  --wrap: 1160px;
+}
+
+.top, .stopka { font-family: Nunito, "Segoe UI", system-ui, sans-serif; line-height: 1.5; -webkit-font-smoothing: antialiased; }
+.top .wrap, .stopka .wrap { max-width: var(--wrap); margin: 0 auto; padding: 0 22px; box-sizing: border-box; }
+.top *, .stopka * { box-sizing: border-box; }
+.top :focus-visible, .stopka :focus-visible { outline: 3px solid var(--orange); outline-offset: 3px; border-radius: 4px; }
+
+.skip { position: absolute; left: -999px; top: 8px; background: #fff; padding: 8px 14px; z-index: 100; }
+.skip:focus { left: 8px; }
+
+/* ---------- Nagłówek ---------- */
+.top {
+  position: sticky; top: 0; z-index: 1100;
+  background: rgba(255, 255, 255, .92);
+  backdrop-filter: blur(10px);
+  border-bottom: 1px solid var(--line);
+}
+.top .wrap { display: flex; align-items: center; gap: 18px; min-height: 68px; }
+.logo { display: flex; align-items: center; gap: 10px; text-decoration: none; color: var(--brand); font-weight: 800; font-size: 1.12rem; letter-spacing: .01em; white-space: nowrap; }
+.logo svg { width: 38px; height: 38px; }
+.menu { display: flex; align-items: center; gap: 4px; margin-left: auto; list-style: none; padding: 0; margin-top: 0; margin-bottom: 0; }
+.menu a { display: block; white-space: nowrap; padding: 8px 12px; border-radius: 999px; text-decoration: none; color: var(--ink); font-weight: 700; font-size: .95rem; }
+.menu a:hover, .menu a[aria-current="true"] { background: var(--brand-soft); color: var(--brand); }
+.menu .badge-mini { font-size: .62rem; vertical-align: 2px; margin-left: 4px; padding: 2px 6px; border-radius: 99px; background: var(--lime); color: var(--night); font-weight: 800; letter-spacing: .04em; }
+.jezyki { flex-shrink: 0; white-space: nowrap; display: flex; gap: 2px; padding: 3px; border: 1px solid var(--line); border-radius: 999px; }
+.jezyki button { border: 0; background: none; font: inherit; font-weight: 800; font-size: .8rem; color: var(--muted); padding: 5px 9px; border-radius: 999px; cursor: pointer; }
+.jezyki button[aria-pressed="true"] { background: var(--brand); color: #fff; }
+.burger { display: none; margin-left: auto; border: 1px solid var(--line); background: #fff; border-radius: 10px; width: 44px; height: 40px; font-size: 1.1rem; color: var(--ink); cursor: pointer; }
+
+.menu a:hover { text-decoration: none; }
+.stopka p { margin: 0; }
+
+.stopka { background: #fff; border-top: 1px solid var(--line); padding: 36px 0 40px; text-align: center; font-size: .92rem; color: var(--muted); }
+.stopka ul { list-style: none; padding: 0; margin: 0 0 18px; display: flex; flex-wrap: wrap; justify-content: center; gap: 6px 22px; }
+.stopka a { color: var(--ink); font-weight: 700; text-decoration: none; }
+.stopka a:hover { color: var(--brand); }
+.yinyang { display: inline-block; font-size: 42px; line-height: 1; margin-bottom: 10px; color: var(--ink); animation: obrot 12s linear infinite; }
+@keyframes obrot { to { transform: rotate(360deg); } }
+
+@media (max-width: 1200px) {
+  .burger { display: block; }
+  .menu { display: none; position: absolute; top: 100%; left: 0; right: 0; flex-direction: column; align-items: stretch; background: #fff; padding: 10px 16px 16px; border-bottom: 1px solid var(--line); box-shadow: 0 12px 24px rgba(0, 0, 0, .08); }
+  .menu.otwarte { display: flex; }
+  .menu a { padding: 12px 14px; font-size: 1rem; }
+  .top .wrap { position: relative; gap: 12px; }
+  .jezyki { order: 2; }
+  .burger { order: 3; margin-left: 0; }
+  .logo { margin-right: auto; }
+}
+@media (max-width: 640px) {
+  .logo span { font-size: 1rem; }
+}
+@media (max-width: 380px) {
+  .logo span { display: none; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .yinyang { animation: none; }
+}

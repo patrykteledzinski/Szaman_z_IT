@@ -17,65 +17,49 @@
     <link href="../css/templatemo-new-vision.css" rel="stylesheet" />
 
   <script src="../js/lang.js"></script>
+  <link rel="stylesheet" href="../fonts/fonts.css">
+  <link rel="stylesheet" href="../css/naglowek.css">
 </head>
 
 <body>
+  <!-- Symbol huny: używany w logo i w tle zdjęcia -->
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true">
+    <symbol id="huna" viewBox="-50 -50 100 100">
+      <g fill="none" stroke="currentColor" stroke-width="3.2">
+        <circle r="46"/><circle r="35"/><circle r="24"/><circle r="13"/>
+        <path d="M0-46V-13M0 13V46M-46 0H-13M13 0H46M-32.5-32.5-9.2-9.2M9.2 9.2 32.5 32.5M32.5-32.5 9.2-9.2M-9.2 9.2-32.5 32.5"/>
+        <circle r="3.4"/>
+      </g>
+      <path fill="currentColor" d="M0-10 2.6-4.5 8.7-5 5.2 0 8.7 5 2.6 4.5 0 10-2.6 4.5-8.7 5-5.2 0-8.7-5-2.6-4.5Z" fill-rule="evenodd"/>
+      <circle r="3.4" fill="#fff"/><circle r="1.6" fill="currentColor"/>
+    </symbol>
+  </svg>
+
+  <header class="top">
+    <div class="wrap">
+      <a class="logo" href="index.html" aria-label="Szaman z IT – top of the page">
+        <svg aria-hidden="true"><use href="#huna"/></svg><span>Szaman z IT</span>
+      </a>
+      <ul class="menu" id="menu">
+        <li><a href="index.html">Games<span class="badge-mini">NEW</span></a></li>
+        <li><a href="nazdrowiepl.html">NaZdrowiePL</a></li>
+        <li><a href="taichi.html">Tai Chi</a></li>
+        <li><a href="cooperation.html" aria-current="page">Cooperation</a></li>
+        <li><a href="shadowdebugging.html">ShadowDebugging</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+      <div class="jezyki" role="group" aria-label="Language">
+        <button type="button" data-lang="pl" aria-pressed="false" title="Polski">PL</button>
+        <button type="button" data-lang="en" aria-pressed="true" title="English">EN</button>
+      </div>
+      <button class="burger" type="button" aria-controls="menu" aria-expanded="false" aria-label="Menu"><i class="fas fa-bars" aria-hidden="true"></i></button>
+    </div>
+  </header>
+
     <!-- Page Header -->
     <div class="container-fluid">
-        <div class="tm-site-header">
-            <div class="row">
-                <div class="col-12 tm-site-header-col">
-                    <div class="tm-site-header-left">
-                        <i class="far fa-2x fa-eye tm-site-icon"></i>
-                        <h1 class="tm-site-name">Work</h1>
-                    </div>
-                    <div class="tm-site-header-right tm-menu-container-outer">
-
-                        <!--Navbar-->
-                        <nav class="navbar navbar-expand-lg">
-
-                            <!-- Collapse button -->
-                            <button class="navbar-toggler toggler-example" type="button" data-toggle="collapse"
-                                data-target="#navbarSupportedContent1" aria-controls="navbarSupportedContent1"
-                                aria-expanded="false" aria-label="Toggle navigation"><span class="dark-blue-text"><i
-                                        class="fas fa-bars fa-1x"></i></span></button>
-
-                            <!-- Collapsible content -->
-                            <div class="collapse navbar-collapse tm-nav" id="navbarSupportedContent1">
-
-                                <!-- Links -->
-                                <ul class="navbar-nav mr-auto">
-                                    <li class="nav-item">
-                                        <a class="nav-link tm-nav-link" href="index.html">About me</main><span
-                                                class="sr-only">(current)</span></a>
-                                    </li>
-                                    <li class="nav-item">
-                                      <a class="nav-link tm-nav-link" href="nazdrowiepl.html">NaZdrowiePL</a>
-                                    </li>
-                                    <li class="nav-item">
-                                      <a class="nav-link tm-nav-link" href="taichi.html">Tai Chi</a>
-                                    </li>
-                                    <li class="nav-item active">
-                                        <a class="nav-link tm-nav-link" href="#">Cooperation</a>
-                                    </li>
-                                    <li class="nav-item">
-                                        <a class="nav-link tm-nav-link" href="shadowdebugging.html">Shadow</a>
-                                    </li>
-                                    <li class="nav-item">
-                                        <a class="nav-link tm-nav-link" href="contact.html">Contact</a>
-                                    </li>
-                                </ul>
-                                <!-- Links -->
-
-                            </div>
-                            <!-- Collapsible content -->
-
-                        </nav>
-                        <!--/.Navbar-->
-                    </div>
-                </div>
-            </div>
-        </div>
+        
 
         <div class="row">
             <div class="col-12">
@@ -145,7 +129,7 @@
                                 style="color:#222; text-decoration:none; font-weight:600;">⬆️ Top of page</a></li>
 
                         <!-- Linki w zadanej kolejności -->
-                        <li><a href="index.html" class="footer-link"
+                        <li><a href="about.html" class="footer-link"
                                 style="color:#222; text-decoration:none; font-weight:600;">About me</a></li>
                         <li><a href="nazdrowiepl.html" class="footer-link" style="color:#222; text-decoration:none; font-weight:600;">NaZdrowiePL</a></li>
                         <li><a href="taichi.html" class="footer-link" style="color:#222; text-decoration:none; font-weight:600;">Tai Chi</a></li>
@@ -189,6 +173,7 @@
 <script src="../slick/slick.min.js"></script>
 <script src="../js/bootstrap.min.js"></script>
 <script src="../js/templatemo-script.js"></script>
+  <script src="../js/strona.js"></script>
 </body>
 
 </html>

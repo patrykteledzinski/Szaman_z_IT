@@ -44,40 +44,48 @@
   }
   </script>
   <script src="../js/lang.js"></script>
+  <link rel="stylesheet" href="../fonts/fonts.css">
+  <link rel="stylesheet" href="../css/naglowek.css">
 </head>
 
 <body>
-  <div class="container-fluid">
-    <div class="tm-site-header">
-      <div class="row">
-        <div class="col-12 tm-site-header-col">
-          <div class="tm-site-header-left">
-            <i class="fas fa-2x fa-seedling tm-site-icon"></i>
-            <h1 class="tm-site-name">NaZdrowiePL</h1>
-          </div>
-          <div class="tm-site-header-right tm-menu-container-outer">
-            <nav class="navbar navbar-expand-lg">
-              <button class="navbar-toggler toggler-example" type="button" data-toggle="collapse"
-                data-target="#navbarSupportedContent1" aria-controls="navbarSupportedContent1"
-                aria-expanded="false" aria-label="Toggle navigation"><span class="dark-blue-text"><i
-                    class="fas fa-bars fa-1x"></i></span></button>
+  <!-- Symbol huny: używany w logo i w tle zdjęcia -->
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true">
+    <symbol id="huna" viewBox="-50 -50 100 100">
+      <g fill="none" stroke="currentColor" stroke-width="3.2">
+        <circle r="46"/><circle r="35"/><circle r="24"/><circle r="13"/>
+        <path d="M0-46V-13M0 13V46M-46 0H-13M13 0H46M-32.5-32.5-9.2-9.2M9.2 9.2 32.5 32.5M32.5-32.5 9.2-9.2M-9.2 9.2-32.5 32.5"/>
+        <circle r="3.4"/>
+      </g>
+      <path fill="currentColor" d="M0-10 2.6-4.5 8.7-5 5.2 0 8.7 5 2.6 4.5 0 10-2.6 4.5-8.7 5-5.2 0-8.7-5-2.6-4.5Z" fill-rule="evenodd"/>
+      <circle r="3.4" fill="#fff"/><circle r="1.6" fill="currentColor"/>
+    </symbol>
+  </svg>
 
-              <div class="collapse navbar-collapse tm-nav" id="navbarSupportedContent1">
-                <ul class="navbar-nav mr-auto">
-                  <li class="nav-item"><a class="nav-link tm-nav-link" href="index.html">About me</a></li>
-                  <li class="nav-item active"><a class="nav-link tm-nav-link" href="#">NaZdrowiePL<span
-                        class="sr-only">(current page)</span></a></li>
-                  <li class="nav-item"><a class="nav-link tm-nav-link" href="taichi.html">Tai Chi</a></li>
-                  <li class="nav-item"><a class="nav-link tm-nav-link" href="cooperation.html">Cooperation</a></li>
-                  <li class="nav-item"><a class="nav-link tm-nav-link" href="shadowdebugging.html">ShadowDebugging</a></li>
-                  <li class="nav-item"><a class="nav-link tm-nav-link" href="contact.html">Contact</a></li>
-                </ul>
-              </div>
-            </nav>
-          </div>
-        </div>
+  <header class="top">
+    <div class="wrap">
+      <a class="logo" href="index.html" aria-label="Szaman z IT – top of the page">
+        <svg aria-hidden="true"><use href="#huna"/></svg><span>Szaman z IT</span>
+      </a>
+      <ul class="menu" id="menu">
+        <li><a href="index.html">Games<span class="badge-mini">NEW</span></a></li>
+        <li><a href="nazdrowiepl.html" aria-current="page">NaZdrowiePL</a></li>
+        <li><a href="taichi.html">Tai Chi</a></li>
+        <li><a href="cooperation.html">Cooperation</a></li>
+        <li><a href="shadowdebugging.html">ShadowDebugging</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+      <div class="jezyki" role="group" aria-label="Language">
+        <button type="button" data-lang="pl" aria-pressed="false" title="Polski">PL</button>
+        <button type="button" data-lang="en" aria-pressed="true" title="English">EN</button>
       </div>
+      <button class="burger" type="button" aria-controls="menu" aria-expanded="false" aria-label="Menu"><i class="fas fa-bars" aria-hidden="true"></i></button>
     </div>
+  </header>
+
+  <div class="container-fluid">
+    
 
     <div class="row">
       <div class="col-12">
@@ -205,7 +213,7 @@
             <h3>Patryk Teledziński</h3>
             <div class="nz-host-role">Co-host · Shaman from IT</div>
             <p>16+ years in IT, now working with emotions and awareness — and practising
-              <a href="taichi.html">Tai Chi</a>. <a href="index.html">More about me</a>.</p>
+              <a href="taichi.html">Tai Chi</a>. <a href="about.html">More about me</a>.</p>
           </div>
         </div>
       </section>
@@ -231,7 +239,7 @@
       <footer class="nz-footer">
         <ul>
           <li><a href="#top" class="footer-link">⬆️ Back to top</a></li>
-          <li><a href="index.html">About me</a></li>
+          <li><a href="about.html">About me</a></li>
           <li><a href="nazdrowiepl.html">NaZdrowiePL</a></li>
           <li><a href="taichi.html">Tai Chi</a></li>
           <li><a href="cooperation.html">Cooperation</a></li>
@@ -253,6 +261,7 @@
   <script src="../js/jquery-3.4.1.min.js"></script>
   <script src="../js/bootstrap.min.js"></script>
   <script src="../js/templatemo-script.js"></script>
+  <script src="../js/strona.js"></script>
 </body>
 
 </html>
