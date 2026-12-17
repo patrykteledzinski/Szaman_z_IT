@@ -66,7 +66,7 @@ body.portal canvas{width:min(100vw,177.78vh);width:min(100vw,177.78dvh);border-r
  body.portal.obrot #obroc{display:block!important;position:fixed;left:0;right:0;bottom:10%;margin:0 16px;pointer-events:none}
 }
 </style>
-  <!-- Statystyki GoatCounter (bez ciasteczek); liczy tylko na szamanzit.pl, nie na serwerku testowym -->
+  <!-- Statystyki GoatCounter (bez ciasteczek); liczy tylko na szamanzit.pl, nie na serwerku testowym; w grze liczy też uruchomienia w ramce -->
   <script>if(/(^|\.)szamanzit\.pl$/.test(location.hostname)){var g=document.createElement('script');g.async=true;g.src='https://gc.zgo.at/count.js';g.setAttribute('data-goatcounter','https://szamanzit.goatcounter.com/count');g.setAttribute('data-goatcounter-settings','{"allow_frame":true}');document.head.appendChild(g)}</script>
 </head>
 <body class="portal">
@@ -156,7 +156,7 @@ const POZ=[
   hity:{pieszy:'GORĄCO!',barierka:'ASFALT SIĘ TOPI!',wirus:'OSA! −30 aury'},
   opis:['Spacja / ↑: skok nad topniejącym asfaltem i spoconymi przechodniami','↓ / S: schyl się pod osą na wysokości głowy','Skok w powietrzu: trik i aura. Zbieraj butelki wody!']},
  {tytul:'Warszawa 2026: Era kukiriniarzy',niebo:['#4b2f80','#b4509a','#ffa978'],noc:false,bloki:'#5e477e',sylw:'#7d62a0',
-  szyldy:['WYPOŻYCZALNIA HULAJNÓG','SERWIS KUKI','ZAPIEKANKI','BAR MLECZNY','LUMPEKS','SKLEP 24H','KEBAB','KWIACIARNIA'],kartka:['ŁADUJE','#3a9a3a'],
+  szyldy:['WYPOŻYCZALNIA HULAJNÓG','SERWIS KUKI','ZAPIEKANKI','BAR MLECZNY','LUMPEKS','SKLEP 24H','KEBAB','KWIACIARNIA'],kartka:['OTWARTE','#3a9a3a'],
   tecze:false,maska:false,moneta:false,guru:true,styl:'kuki',boss:true,meta:['META','GG, BRO'],wygrana:'UNC POKONANY!',zbior:'brokułów',zbiorNazwa:'Brokuły',
   neony:[['AURA FARMING','#b6f23a'],['NO I PEAK','#ff5ad6'],['67','#ffb02e']],
   hity:{pieszy:'KUKIRINIARZ!',lezaca:'LEŻĄCA HULAJNOGA!',wirus:'SLOP! −30 aury',kapec:'KAPEĆ OD UNCA!'},
@@ -190,7 +190,7 @@ const EN=[
   meta:['END OF','HEATWAVE'],wygrana:'2025 CLEARED',zbior:'water bottles',zbiorNazwa:'Water',
   hity:{pieszy:'SO HOT!',barierka:'ASPHALT MELTING!',wirus:'WASP! −30 aura'},
   opis:['Space / ↑: jump over melting asphalt and sweaty people','↓ / S: crouch under the wasp at head height','Jump again mid-air: trick and aura. Grab the water bottles!']},
- {tytul:'Warsaw 2026: Scooter Mania',szyldy:['SCOOTER RENTAL','SCOOTER SERVICE','ZAPIEKANKI','MILK BAR','THRIFT SHOP','24H SHOP','KEBAB','FLOWERS'],kartka:['CHARGING','#3a9a3a'],
+ {tytul:'Warsaw 2026: Scooter Mania',szyldy:['SCOOTER RENTAL','SCOOTER SERVICE','ZAPIEKANKI','MILK BAR','THRIFT SHOP','24H SHOP','KEBAB','FLOWERS'],kartka:['OPEN','#3a9a3a'],
   neony:[['AURA FARMING','#b6f23a'],["THAT'S PEAK",'#ff5ad6'],['67','#ffb02e']],
   meta:['FINISH','GG, BRO'],wygrana:'UNC DEFEATED!',zbior:'broccolis',zbiorNazwa:'Broccolis',
   hity:{pieszy:'SCOOTER KID!',lezaca:'FALLEN SCOOTER!',wirus:'SLOP! −30 aura',kapec:"UNC'S SLIPPER!"},
