@@ -24,7 +24,7 @@
     jasna: { kolor: '#f2f2ee', jasna: true },
     ciemna: { kolor: '#1b1b22', jasna: false },
   };
-  const stan = { kolor: 'ciemna', strona: 'przod' };
+  const stan = { kolor: 'jasna', strona: 'przod' };
   const rysuj = () => {
     const k = KOLORY[stan.kolor];
     ryc.innerHTML = bluza({

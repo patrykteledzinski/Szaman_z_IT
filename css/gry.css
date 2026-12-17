@@ -1,4 +1,4 @@
-/* Podstrona Gry (gry.html / eng/games.html): gra w ramce i bluza z Brokułem.
+/* Podstrona Gry (strona główna: index.html / eng/index.html): gra w ramce i bluza z Brokułem.
    Korzysta ze zmiennych i przycisków z naglowek.css i strona.css. */
 
 .gry-strona { background: radial-gradient(1200px 520px at 85% -10%, #26324a 0%, transparent 60%), var(--night); color: #d9dce4; position: relative; padding: 64px 0 80px; }
@@ -41,8 +41,8 @@ kbd { display: inline-block; font: 800 .78rem Nunito, sans-serif; padding: 1px 7
 .bluza { position: relative; width: 100%; aspect-ratio: 400 / 460; }
 .bluza svg { position: absolute; inset: 0; width: 100%; height: 100%; }
 .bluza .nadruk { position: absolute; object-fit: contain; }
-.bluza .nadruk.przod { left: 31%; top: 27%; width: 38%; height: 44%; }
-.bluza .nadruk.tyl { left: 26%; top: 24%; width: 48%; height: 36%; }
+.bluza .nadruk.przod { left: 31%; top: 27%; width: 38%; height: 49%; }
+.bluza .nadruk.tyl { left: 24%; top: 23%; width: 52%; height: 43%; object-position: top; }
 .przelacz { display: flex; justify-content: center; gap: 6px; margin-top: 14px; }
 .wybor { display: flex; flex-wrap: wrap; gap: 8px; margin: 0 0 18px; }
 .przelacz button, .wybor button { font: 800 .92rem Nunito, sans-serif; background: #fff; color: var(--ink); border: 2px solid var(--line); border-radius: 12px; padding: 7px 15px; cursor: pointer; display: inline-flex; align-items: center; gap: 8px; }

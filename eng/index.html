@@ -3,26 +3,28 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Szaman z IT – Patryk Teledziński: about me, NaZdrowiePL channel and games</title>
-  <meta name="description" content="Patryk Teledziński – the Shaman from IT. Over 16 years in IT, now working with emotions and imagination (ShadowDebugging), co-hosting the YouTube channel NaZdrowiePL about plants, food and health, and building browser games.">
-  <meta property="og:title" content="Szaman z IT – Patryk Teledziński">
-  <meta property="og:description" content="About me, the NaZdrowiePL YouTube channel and the free browser game Hulaj Brokuł.">
-  <meta property="og:image" content="https://szamanzit.pl/img/szaman-it-1600.webp">
+  <title>Shaman from IT Games – play Hulaj Brokuł free in your browser, plus the Broccoli hoodie</title>
+  <meta name="description" content="Hulaj Brokuł – a free browser game: a kid with a broccoli haircut rides an e-scooter through Warsaw 2020–2026. Play right away on desktop or phone. The Broccoli hoodie is coming soon.">
+  <link rel="canonical" href="https://szamanzit.pl/eng/">
+  <meta property="og:title" content="Hulaj Brokuł – play free in your browser">
+  <meta property="og:description" content="Seven levels, seven years of Warsaw, youth slang and Unc the slipper-throwing boss. Runs instantly, nothing to install.">
+  <meta property="og:image" content="https://szamanzit.pl/img/hulaj-brokul-960.webp">
+  <meta property="og:url" content="https://szamanzit.pl/eng/">
   <meta property="og:type" content="website">
-  <meta name="theme-color" content="#16336b">
+  <meta name="theme-color" content="#12141b">
   <link rel="alternate" hreflang="pl" href="https://szamanzit.pl/">
-  <link rel="alternate" hreflang="en" href="https://szamanzit.pl/eng/index.html">
+  <link rel="alternate" hreflang="en" href="https://szamanzit.pl/eng/">
   <link rel="preload" href="../fonts/nunito-latin.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="../fonts/fonts.css">
   <link rel="stylesheet" href="../css/all.min.css">
   <link rel="stylesheet" href="../css/naglowek.css">
   <link rel="stylesheet" href="../css/strona.css">
+  <link rel="stylesheet" href="../css/gry.css">
   <script src="../js/lang.js"></script>
 </head>
 <body id="top">
   <a class="skip" href="#tresc">Skip to content</a>
 
-  <!-- Symbol huny: używany w logo i w tle zdjęcia -->
   <svg width="0" height="0" style="position:absolute" aria-hidden="true">
     <symbol id="huna" viewBox="-50 -50 100 100">
       <g fill="none" stroke="currentColor" stroke-width="3.2">
@@ -37,285 +39,134 @@
 
   <header class="top">
     <div class="wrap">
-      <a class="logo" href="#top" aria-label="Szaman z IT – top of the page">
+      <a class="logo" href="index.html" aria-label="Szaman z IT – home page">
         <svg aria-hidden="true"><use href="#huna"/></svg><span>Szaman z IT</span>
       </a>
       <ul class="menu" id="menu">
-        <li><a href="#o-mnie">About</a></li>
-        <li><a href="#nazdrowie">NaZdrowiePL</a></li>
-        <li><a href="games.html">Games<span class="badge-mini">NEW</span></a></li>
+        <li><a href="index.html" aria-current="page">Games<span class="badge-mini">NEW</span></a></li>
+        <li><a href="nazdrowiepl.html">NaZdrowiePL</a></li>
         <li><a href="taichi.html">Tai Chi</a></li>
         <li><a href="cooperation.html">Cooperation</a></li>
         <li><a href="shadowdebugging.html">ShadowDebugging</a></li>
+        <li><a href="about.html">About</a></li>
         <li><a href="contact.html">Contact</a></li>
       </ul>
       <div class="jezyki" role="group" aria-label="Language">
         <button type="button" data-lang="pl" aria-pressed="false" title="Polski">PL</button>
         <button type="button" data-lang="en" aria-pressed="true" title="English">EN</button>
-        <button type="button" data-lang="zh" aria-pressed="false" title="中文 – Tai Chi">中文</button>
       </div>
       <button class="burger" type="button" aria-controls="menu" aria-expanded="false" aria-label="Menu"><i class="fas fa-bars" aria-hidden="true"></i></button>
     </div>
   </header>
 
   <main id="tresc">
-    <!-- ===== Start ===== -->
-    <section class="hero">
-      <div class="wrap">
-        <div>
-          <span class="eyebrow">Patryk Teledziński · Warsaw, Poland</span>
-          <h1>Szaman z IT</h1>
-          <p class="lead">
-            For over 16 years I took care of software quality. Today I combine analytical
-            thinking with intuition: I work with emotions and imagination, co-host a YouTube
-            channel about health, and make games after hours.
-          </p>
-          <nav class="sciezki" aria-label="Page sections">
-            <a class="sciezka s1" href="#o-mnie">
-              <i class="far fa-eye" aria-hidden="true"></i>
-              <b>About me</b>
-              <span>My path from IT to working with people</span>
-            </a>
-            <a class="sciezka s2" href="#nazdrowie">
-              <i class="fab fa-youtube" aria-hidden="true"></i>
-              <b>NaZdrowiePL</b>
-              <span>A channel about plants, food and health</span>
-            </a>
-            <a class="sciezka s3" href="games.html">
-              <i class="fas fa-gamepad" aria-hidden="true"></i>
-              <b>Games</b>
-              <span>Play Hulaj Brokuł for free and see the Broccoli hoodie</span>
-            </a>
-          </nav>
-        </div>
-        <div class="portret">
-          <svg class="krag" aria-hidden="true"><use href="#huna"/></svg>
-          <img src="../img/patryk-640.webp" width="640" height="640" alt="Patryk Teledziński – Szaman z IT">
-          <div class="podpis">Patryk Teledziński<small>QA · huna · NaZdrowiePL</small></div>
-        </div>
-      </div>
-    </section>
-
-    <!-- ===== 01 O mnie ===== -->
-    <section class="sekcja" id="o-mnie" aria-labelledby="o-mnie-tytul">
+    <!-- ===== Gra ===== -->
+    <section class="gry-strona" aria-labelledby="gry-tytul">
+      <div class="tasma" aria-hidden="true"></div>
       <div class="wrap">
         <div class="naglowek">
-          <span class="nr">01 · About me</span>
-          <h2 id="o-mnie-tytul">From technology to working with people</h2>
-        </div>
-
-        <div class="omnie-wstep">
-          <div class="tekst">
-            <p>
-              My name is <strong>Patryk Teledziński</strong>. I come from Warsaw and have over
-              16 years of experience in IT. As a software quality assurance specialist I have
-              worked with many technology companies. You can read more about that part of my
-              journey on
-              <a href="https://pl.linkedin.com/in/patryk-teledzinski" target="_blank" rel="noopener noreferrer">my LinkedIn profile</a>.
-            </p>
-            <p>
-              In technology I wanted to make people's lives easier. Testing taught me attention
-              to detail, asking questions and looking for the root causes of problems. Over time
-              I became more and more interested in how we think, feel emotions and make decisions.
-            </p>
-          </div>
-          <ul class="fakty">
-            <li><i class="fas fa-laptop-code" aria-hidden="true"></i><span><b>16+ years in IT</b>Software quality assurance (QA)</span></li>
-            <li><i class="fas fa-tree" aria-hidden="true"></i><span><b>A village near Warsaw</b>Forest, chopping wood and running barefoot all year round</span></li>
-            <li><i class="fas fa-wind" aria-hidden="true"></i><span><b>Huna</b>Learning from Serge Kahili King</span></li>
-            <li><i class="fas fa-fire-alt" aria-hidden="true"></i><span><b>Banya ceremonies</b>Alongside banya master Andrei Lvouski</span></li>
-            <li><i class="fab fa-youtube" aria-hidden="true"></i><span><b>NaZdrowiePL</b>Co-hosting a channel about health</span></li>
-          </ul>
-        </div>
-
-        <div class="droga">
-          <article class="etap">
-            <span class="krok" aria-hidden="true">1</span>
-            <div class="ikona"><i class="fas fa-tree" aria-hidden="true"></i></div>
-            <h3>Nature and a new rhythm</h3>
-            <p>
-              After the pandemic and the move to remote work, I decided to change the rhythm of
-              my days. I moved from Warsaw to Krępa, a village near Piaseczno. The nearby forest,
-              chopping wood and running barefoot all year round helped me rediscover simplicity
-              and contact with nature.
-            </p>
-            <p>
-              At that time I began to study Huna and shamanic practices. That is how
-              <strong>Szaman z IT</strong> (the Shaman from IT) was born — a name that joins my
-              analytical experience with intuition, imagination and an interest in human consciousness.
-            </p>
-          </article>
-          <article class="etap">
-            <span class="krok" aria-hidden="true">2</span>
-            <div class="ikona"><i class="fas fa-wind" aria-hidden="true"></i></div>
-            <h3>Huna and my teachers</h3>
-            <p>
-              An important beginning for me was <strong>“Urban Shaman”</strong> by Serge Kahili
-              King. Later I read <strong>“Instant Healing”</strong> and <strong>“Master Your Hidden
-              Self”</strong>. The exercises in them became my starting point for working with
-              attention, imagination and my own reactions.
-            </p>
-            <p>
-              My search led me to Serge Kahili King's weekly Wednesday meetings online. I take
-              part, ask questions and learn directly from the author of the books that inspired me.
-            </p>
-          </article>
-          <article class="etap">
-            <span class="krok" aria-hidden="true">3</span>
-            <div class="ikona"><i class="fas fa-hot-tub" aria-hidden="true"></i></div>
-            <h3>Nature, encounters and the banya ceremony</h3>
-            <p>
-              The forest also became a place of important encounters. That is where I met
-              <strong>Andrei Lvouski</strong>, a shaman from Belarus who leads banya ceremonies.
-            </p>
-            <p>
-              Our conversations grew into working together at weekend ceremonies. Andrei is my
-              teacher — a banya master — from whom I learn how to lead ceremonies and accompany
-              their participants.
-            </p>
-          </article>
-          <article class="etap">
-            <span class="krok" aria-hidden="true">4</span>
-            <div class="ikona"><i class="fas fa-yin-yang" aria-hidden="true"></i></div>
-            <h3>ShadowDebugging</h3>
-            <p>
-              The next stage of my path became <strong>ShadowDebugging</strong> — one-to-one work
-              with emotions, imagination and the parts of ourselves that are hard to notice or accept.
-            </p>
-            <p>
-              I use conversation, visualisation and intuition. The analytical attention I brought
-              from IT helps me ask questions and make sense of what comes up.
-            </p>
-          </article>
-        </div>
-
-        <div class="praca">
-          <div>
-            <span class="tag">Working with me</span>
-            <h3>What you can come to me with</h3>
-            <p>
-              I meet people working in companies, entrepreneurs and people looking for their own
-              path of growth. What they often share is a need to pause and understand themselves better.
-            </p>
-            <p>
-              You may want to look at recurring patterns in relationships, a feeling of being stuck
-              in work or life, difficult emotions or expectations that pull you away from your own
-              needs. Simple curiosity about yourself is a good starting point too.
-            </p>
-            <p>
-              What matters to me is attentive conversation, respect for your experience and space
-              for your own answers.
-            </p>
-            <div class="akcje">
-              <a class="btn btn-brand" href="contact.html"><i class="fas fa-envelope" aria-hidden="true"></i> Write to me</a>
-              <a class="btn btn-ghost" href="shadowdebugging.html">More about ShadowDebugging</a>
-            </div>
-          </div>
-          <div>
-            <span class="tag">The first session</span>
-            <h3>How it works</h3>
-            <ol class="kroki">
-              <li><b>Conversation and intention</b>You tell me about your situation and needs. Together we set the direction of the session.</li>
-              <li><b>Calming down and focusing</b>A moment to settle and notice what you feel.</li>
-              <li><b>Working with imagination and emotions</b>We look at images, associations and emotions, and search for meanings that matter to you.</li>
-              <li><b>Summary and next steps</b>We return to the key insights. If helpful, I suggest an exercise for your own reflection.</li>
-            </ol>
-          </div>
-        </div>
-
-        <h3 class="ksiazki-tytul">Books that accompany my path</h3>
-        <div class="ksiazki">
-          <article class="ksiazka">
-            <img src="https://bigimg.taniaksiazka.pl/images/popups/8D2/50941802311KS.jpg" alt="Cover: Urban Shaman" loading="lazy" width="300" height="450">
-            <b>Urban Shaman</b><small>Serge Kahili King</small>
-            <p>One of the beginnings of my interest in Huna — an invitation to mindfulness and to joining spiritual practice with everyday city life.</p>
-          </article>
-          <article class="ksiazka">
-            <img src="https://staticl.poczytaj.pl/88000/natychmiastowe-uzdrawianie-serge-kahili-king,88287-l.jpg" alt="Cover: Instant Healing" loading="lazy" width="300" height="450">
-            <b>Instant Healing</b><small>Serge Kahili King</small>
-            <p>The next step in exploring this approach. I treat its exercises as material for my own practice and reflection.</p>
-          </article>
-          <article class="ksiazka">
-            <img src="https://bigimg.taniaksiazka.pl/images/popups/413/kos61.jpg" alt="Cover: Master Your Hidden Self" loading="lazy" width="300" height="450">
-            <b>Master Your Hidden Self</b><small>Serge Kahili King</small>
-            <p>An encouragement to explore your own beliefs, habits and reactions — and how they shape everyday choices.</p>
-          </article>
-          <article class="ksiazka">
-            <img src="https://cf-tk.statiki.pl/images/large-x2/C08/9788368516180.webp" alt="Cover: You Don’t Have To (Polish edition)" loading="lazy" width="300" height="450">
-            <b>You Don’t Have To</b><small>Armen Mekhakyan</small>
-            <p>About inner pressure and other people’s expectations. An inspiration to look for calm and authenticity.</p>
-          </article>
-          <article class="ksiazka">
-            <img src="https://ecsmedia.pl/c/radykalne-wybaczanie-b-iext197713141.jpg" alt="Cover: Radical Forgiveness" loading="lazy" width="300" height="450">
-            <b>Radical Forgiveness</b><small>Colin C. Tipping</small>
-            <p>Important to me after my divorce. I suggest its three-letters technique as an exercise between ShadowDebugging sessions.</p>
-          </article>
-        </div>
-      </div>
-    </section>
-
-    <!-- ===== 02 NaZdrowiePL ===== -->
-    <section class="sekcja nazdrowie" id="nazdrowie" aria-labelledby="nazdrowie-tytul">
-      <div class="wrap">
-        <div class="naglowek">
-          <span class="nr">02 · YouTube channel</span>
-          <h2 id="nazdrowie-tytul">NaZdrowiePL — plants, food and health</h2>
+          <span class="nr">Shaman from IT Games</span>
+          <h1 id="gry-tytul">Hulaj Brokuł</h1>
           <p>
-            Together with <strong>Jan Szczepański</strong> and <strong>Bożena Ryczkowska</strong>
-            I co-host <strong>NaZdrowiePL</strong> (Polish for “cheers to health”). We show herbs
-            and plants, look into old recipes, cook and check what our ancestors’ wisdom can
-            still offer today. Bożena is my mentor in medicine and the founder of the channel.
-            <em>Episodes are in Polish.</em>
+            Simple browser games with humour, Polish youth slang and Warsaw in the background.
+            I draw the characters myself and build the code and art with the help of AI.
+            The first game runs right here — nothing to install, no account needed.
           </p>
         </div>
-        <div class="kanal">
-          <div>
-            <div class="wideo">
-              <iframe src="https://www.youtube-nocookie.com/embed/videoseries?list=UU_JnYb_ph4xOU39twzTz4Qw"
-                title="NaZdrowiePL – latest episode" loading="lazy"
-                allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
-                referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
-            </div>
-            <div class="akcje">
-              <a class="btn btn-yt" href="https://www.youtube.com/@NazdrowiePL?sub_confirmation=1" target="_blank" rel="noopener"><i class="fab fa-youtube" aria-hidden="true"></i> Subscribe</a>
-              <a class="btn btn-green" href="nazdrowiepl.html">All episodes and about the channel</a>
-            </div>
+
+        <article class="gra-duza">
+          <div class="ekran">
+            <button class="start" type="button" data-src="../gry/hulaj-brokul/" aria-label="Start Hulaj Brokuł">
+              <img src="../img/hulaj-brokul-960.webp" width="960" height="540" alt="">
+              <span class="graj"><i class="fas fa-play" aria-hidden="true"></i> Play for free</span>
+            </button>
           </div>
-          <div class="odcinki">
-            <h3>Latest episodes</h3>
-            <a class="odcinek" href="https://www.youtube.com/watch?v=mtT4s6LlW2I" target="_blank" rel="noopener">
-              <img src="https://i.ytimg.com/vi/mtT4s6LlW2I/mqdefault.jpg" alt="" loading="lazy" width="320" height="180">
-              <span><small>Episode 7</small><b>Toothpaste</b></span>
-            </a>
-            <a class="odcinek" href="https://www.youtube.com/watch?v=pMQXIP_jAgM" target="_blank" rel="noopener">
-              <img src="https://i.ytimg.com/vi/pMQXIP_jAgM/mqdefault.jpg" alt="" loading="lazy" width="320" height="180">
-              <span><small>Episode 6</small><b>Millet groats</b></span>
-            </a>
-            <a class="odcinek" href="https://www.youtube.com/watch?v=6OsJloQPmlo" target="_blank" rel="noopener">
-              <img src="https://i.ytimg.com/vi/6OsJloQPmlo/mqdefault.jpg" alt="" loading="lazy" width="320" height="180">
-              <span><small>Episode 5</small><b>Oyster mushroom nuggets</b></span>
-            </a>
-            <a class="odcinek" href="https://www.youtube.com/watch?v=9va2h5RbpeQ" target="_blank" rel="noopener">
-              <img src="https://i.ytimg.com/vi/9va2h5RbpeQ/mqdefault.jpg" alt="" loading="lazy" width="320" height="180">
-              <span><small>Episode 4</small><b>Our daily bread</b></span>
-            </a>
-            <ul class="prowadzacy" aria-label="Hosts">
-              <li>Bożena Ryczkowska</li><li>Jan Szczepański</li><li>Patryk Teledziński</li>
+          <div class="gra-info">
+            <div>
+              <h2>About the game</h2>
+              <ul class="cechy">
+                <li>Free</li><li>In the browser</li><li>Desktop and phone</li><li>EN / PL</li>
+              </ul>
+              <p>
+                A kid with a green broccoli haircut races an electric scooter through Warsaw.
+                Seven levels are seven years: from lockdown, through the crypto craze and
+                the AI boom, to heatwaves and the final boss — Unc, who throws slippers.
+                Collect coins, buy new hoodies and scooters, earn stars and hit PEAK.
+              </p>
+              <div class="lata" aria-label="Game levels">
+                <span>2020</span><span>2021</span><span>2022</span><span>2023</span><span>2024</span><span>2025</span><span>2026</span>
+              </div>
+              <div class="akcje">
+                <a class="btn btn-lime" href="../gry/hulaj-brokul/"><i class="fas fa-expand" aria-hidden="true"></i> Play full screen</a>
+                <a class="btn btn-ciemny" href="https://pakier.itch.io/hulaj-brokul" target="_blank" rel="noopener"><i class="fas fa-external-link-alt" aria-hidden="true"></i> Game page on itch.io</a>
+              </div>
+            </div>
+            <ul class="sterowanie">
+              <li><h3>How to play</h3></li>
+              <li><b>Jump:</b> <kbd>Space</kbd> / <kbd>↑</kbd> or tap the right side of the screen</li>
+              <li><b>Air trick:</b> jump again mid-air</li>
+              <li><b>Duck:</b> hold <kbd>↓</kbd> / <kbd>S</kbd> or the left side of the screen</li>
+              <li><b>Pause:</b> <kbd>P</kbd> · <b>speed:</b> <kbd>T</kbd> (Chill, Normal, Turbo)</li>
+              <li><b>PEAK:</b> fill the aura bar and Broccoli dodges on his own</li>
             </ul>
           </div>
+        </article>
+
+        <div class="wkrotce-gra">
+          <i class="fas fa-hammer" aria-hidden="true"></i>
+          <div>
+            <h3>The next game is in production</h3>
+            <p>Short, funny and playable straight in the browser again.</p>
+          </div>
         </div>
-        <p class="uwaga">The videos are educational and informational and do not replace individual medical advice.</p>
       </div>
     </section>
 
-    <!-- ===== Kontakt ===== -->
-    <section class="sekcja kontakt" aria-labelledby="kontakt-tytul">
+    <!-- ===== Bluza ===== -->
+    <section class="sekcja merch" id="bluza" aria-labelledby="bluza-tytul">
       <div class="wrap">
-        <h2 id="kontakt-tytul">Let’s talk</h2>
-        <p>Want to book a session, suggest an episode topic or work together? Write to me — I reply personally.</p>
-        <div class="akcje">
-          <a class="btn btn-brand" href="contact.html"><i class="fas fa-envelope" aria-hidden="true"></i> Contact</a>
-          <a class="btn btn-ghost" href="cooperation.html"><i class="fas fa-handshake" aria-hidden="true"></i> Cooperation</a>
+        <div class="naglowek">
+          <span class="nr">Merch</span>
+          <h2 id="bluza-tytul">The Broccoli hoodie</h2>
+          <p>The game’s hero on a hoodie — with a QR code on the sleeve that takes you straight to the game.</p>
+        </div>
+
+        <div class="produkt">
+          <div>
+            <div class="scena">
+              <div class="bluza" data-baza="../" role="img" aria-label="Preview of the Hulaj Brokuł hoodie"></div>
+              <div class="przelacz" role="group" aria-label="Hoodie side">
+                <button type="button" data-grupa="strona" data-v="przod" aria-pressed="true">Front</button>
+                <button type="button" data-grupa="strona" data-v="tyl" aria-pressed="false">Back</button>
+              </div>
+            </div>
+          </div>
+          <div class="opis-bluzy">
+            <h3>“Hulaj Brokuł” hoodie</h3>
+            <p>A classic hoodie with a front pocket. Prints made from the characters in the game.</p>
+            <ul class="cechy-bluzy">
+              <li><i class="fas fa-tshirt" aria-hidden="true"></i><span><b>Front:</b> Broccoli on his scooter with the game logo</span></li>
+              <li><i class="fas fa-shoe-prints" aria-hidden="true"></i><span><b>Back:</b> Unc throwing a slipper over Broccoli’s head</span></li>
+              <li><i class="fas fa-qrcode" aria-hidden="true"></i><span><b>Sleeve:</b> QR code to the game — scan and ride</span></li>
+            </ul>
+            <p class="etykieta">Colour</p>
+            <div class="wybor" role="group" aria-label="Colour">
+              <button type="button" data-grupa="kolor" data-v="jasna" aria-pressed="true"><span class="kropka" style="background:#f2f2ee"></span>White</button>
+              <button type="button" data-grupa="kolor" data-v="ciemna" aria-pressed="false"><span class="kropka" style="background:#1b1b22"></span>Black</button>
+            </div>
+            <p class="etykieta">Size</p>
+            <div class="wybor" role="group" aria-label="Size">
+              <button type="button" data-grupa="rozmiar" aria-pressed="false">S</button>
+              <button type="button" data-grupa="rozmiar" aria-pressed="true">M</button>
+              <button type="button" data-grupa="rozmiar" aria-pressed="false">L</button>
+              <button type="button" data-grupa="rozmiar" aria-pressed="false">XL</button>
+              <button type="button" data-grupa="rozmiar" aria-pressed="false">XXL</button>
+            </div>
+            <div class="kup">
+              <button class="btn btn-pomarancz" type="button" disabled><i class="fas fa-clock" aria-hidden="true"></i> Coming soon</button>
+            </div>
+            <p class="przypis-sklep">Sales start soon. Want one right now? <a href="contact.html">Drop me a message</a>.</p>
+          </div>
         </div>
       </div>
     </section>
@@ -325,12 +176,12 @@
     <div class="wrap">
       <ul>
         <li><a href="#top">⬆️ Back to top</a></li>
-        <li><a href="#o-mnie">About</a></li>
+        <li><a href="index.html">Games</a></li>
         <li><a href="nazdrowiepl.html">NaZdrowiePL</a></li>
-        <li><a href="games.html">Games</a></li>
         <li><a href="taichi.html">Tai Chi</a></li>
         <li><a href="cooperation.html">Cooperation</a></li>
         <li><a href="shadowdebugging.html">ShadowDebugging</a></li>
+        <li><a href="about.html">About</a></li>
         <li><a href="contact.html">Contact</a></li>
       </ul>
       <div class="yinyang" aria-hidden="true">☯</div>
@@ -339,5 +190,7 @@
   </footer>
 
   <script src="../js/strona.js"></script>
+  <script src="../js/bluza.js"></script>
+  <script src="../js/gry.js"></script>
 </body>
 </html>
