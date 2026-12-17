@@ -8,7 +8,6 @@
   const ROUTES = [
     { pl: "/index.html", en: "/eng/index.html", ru: "/rus/index.html" },
     { pl: "/omnie.html", en: "/eng/about.html", ru: "/rus/index.html" },
-    { pl: "/omnie.html", en: "/eng/taichi.html", ru: "/rus/index.html" },
     { pl: "/nazdrowiepl.html", en: "/eng/nazdrowiepl.html", ru: "/rus/index.html" },
     { pl: "/wspolpraca.html", en: "/eng/cooperation.html", ru: "/rus/wspolpraca.html" },
     { pl: "/debugowaniecienia.html", en: "/eng/shadowdebugging.html", ru: "/rus/debugowaniecienia.html" },
