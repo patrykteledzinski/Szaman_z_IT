@@ -13,6 +13,8 @@
     f.allow = 'fullscreen; autoplay';
     f.setAttribute('allowfullscreen', '');
     start.replaceWith(f);
+    // Statystyki: kliknięcie „Graj” jako zdarzenie (gra w ramce liczy się też jako wejście na /gry/hulaj-brokul/).
+    if (window.goatcounter && goatcounter.count) goatcounter.count({ path: 'klik-graj-' + jezyk, title: 'Kliknięcie Graj (' + jezyk + ')', event: true });
     f.focus();
   });
 
