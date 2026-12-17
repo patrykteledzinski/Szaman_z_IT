@@ -9,6 +9,7 @@
     { pl: "/index.html", en: "/eng/index.html", ru: "/rus/index.html" },
     { pl: "/index.html", en: "/eng/taichi.html", ru: "/rus/index.html", zh: "/zh/taichi.html" },
     { pl: "/nazdrowiepl.html", en: "/eng/nazdrowiepl.html", ru: "/rus/index.html" },
+    { pl: "/gry.html", en: "/eng/games.html", ru: "/rus/index.html" },
     { pl: "/wspolpraca.html", en: "/eng/cooperation.html", ru: "/rus/wspolpraca.html" },
     { pl: "/debugowaniecienia.html", en: "/eng/shadowdebugging.html", ru: "/rus/debugowaniecienia.html" },
     { pl: "/kontakt.html", en: "/eng/contact.html", ru: "/rus/kontakt.html" },
